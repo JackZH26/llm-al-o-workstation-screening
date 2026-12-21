@@ -813,6 +813,241 @@ def audit_history():
     return values
 
 
+def rank_bounds():
+    """Bound rank contributions without assuming a value for any unlisted rank."""
+    b = pd.read_csv(T / "band_support.csv")
+    q = pd.read_csv(T / "responses.csv")
+    keys = ["key", "width_Ry"]
+    check(not b.duplicated(keys + ["rank"]).any(), "duplicate rank")
+    check(not q.duplicated(keys).any(), "duplicate optical record")
+    omit = (b.min_eV > 0) | (b.max_eV < 0)
+    check(omit.eq(b.does_not_span_EF).all(), "rank classification")
+    # The archived numerators, including the total, have four decimal places.
+    eps = 5e-5
+    b["lower"] = (b.eta_recorded - eps).clip(lower=0)
+    subsets = b.groupby(keys + ["does_not_span_EF"]).lower.sum().unstack(fill_value=0)
+    fields = ["id", "key", "width_Ry", "tracked", "N", "eta"]
+    r = q[fields].copy()
+    r["fraction_S"] = 1.0 - q.nonstraddling_weight
+    r = r.join(
+        subsets.rename(columns={0: "eta_S_min", 1: "outside_min"}), on=keys, validate="1:1"
+    )
+    r["eta_S_max"] = r.eta + eps - r.pop("outside_min")
+    check((r.eta_S_min <= r.eta_S_max).all(), "inconsistent rank contributions")
+    check(r.fraction_S.between(0, 1, inclusive="right").all(), "empty denominator")
+    for suffix in ("min", "max"):
+        # C_S retains the full denominator. D_S changes it to N times fraction_S.
+        r["C_S_" + suffix] = np.sqrt(r["eta_S_" + suffix] / r.N)
+        r["D_S_" + suffix] = r["C_S_" + suffix] / np.sqrt(r.fraction_S)
+    put("rank_bounds", r)
+    print(f"Computed intervals for {len(r)} direction and width combinations.")
+
+
+def sensitivity():
+    """Count work after the matched comparison and describe DOS sign sensitivity."""
+    jobs = csv("attempts")
+    jobs["start"] = pd.to_datetime(jobs.started_utc, utc=True, format="ISO8601")
+    decisions = pd.read_csv(T / "decisions.csv")
+    cases = decisions[decisions.passed_A == 1]
+    totals = []
+    for d in cases.itertuples():
+        group = jobs[jobs.id == d.id]
+        ref = group[group.job == d.run]
+        check(len(ref) == 1, d.id)
+        later = group[group.start > ref.start.iloc[0]]
+        static = later[later.calculation == "scf"]
+        relax = later[later.calculation == "vc-relax"]
+        check(len(later) == len(static) + len(relax), d.id)
+        totals.append(
+            dict(
+                id=d.id,
+                comparison=d.run,
+                residual_ok=d.residual_ok,
+                later_attempts=len(later),
+                later_s=later.wall_s.sum(),
+                static_attempts=len(static),
+                static_s=static.wall_s.sum(),
+                relaxation_attempts=len(relax),
+                relaxation_s=relax.wall_s.sum(),
+            )
+        )
+    times = pd.DataFrame(totals)
+    put("post_comparison", times)
+    failed = jobs[jobs.status == "attempt_incomplete_or_failed"]
+    flagged = times[times.residual_ok == 0]
+    hours = dict(
+        incomplete_or_failed_attempts=len(failed),
+        incomplete_or_failed_h=failed.wall_s.sum() / 3600,
+        flagged_designs=len(flagged),
+        later_attempts=flagged.later_attempts.sum(),
+        later_h=flagged.later_s.sum() / 3600,
+        later_percent=100 * flagged.later_s.sum() / jobs.wall_s.sum(),
+        later_static_h=flagged.static_s.sum() / 3600,
+        later_relaxation_h=flagged.relaxation_s.sum() / 3600,
+    )
+    paired = pd.read_csv(T / "control_DOS.csv").set_index("id")
+    x, y = paired["delta_0.005"], paired["delta_0.015"]
+    flip = x * y < 0
+    small = np.minimum(x.abs(), y.abs())
+    contrast = []
+    for floor in (0, 0.01, 0.05, 0.10):
+        use = small > floor
+        contrast.append(
+            dict(
+                min_abs_delta_exclusive=floor,
+                pairs=use.sum(),
+                sign_changes=(use & flip).sum(),
+                changed_ids=paired.index[use & flip].tolist(),
+            )
+        )
+    save(
+        "sensitivity_summary",
+        dict(
+            wall_times=hours,
+            median_smaller_magnitude_among_reversals=small[flip].median(),
+            control_contrasts=contrast,
+        ),
+    )
+    print(f"Reviewed later attempts for {len(times)} advancements and {len(paired)} DOS pairs.")
+
+
+def refilled_pair(e, w):
+    """Refill a frozen spectrum at 15 mRy after measuring its 5 mRy integer count."""
+    from scipy.optimize import brentq
+
+    def number(shift, width):
+        return w @ expit((shift - e) / (width * HA / 2)).sum(1)
+
+    initial = number(0, 0.005)
+    count = round(initial)
+    close(initial, count, 1e-6)
+    shift = brentq(lambda mu: number(mu, 0.015) - count, -2, 2, xtol=1e-13)
+    close(number(shift, 0.015), count, 1e-8)
+    # The whole stored band window remains well above the shifted chemical potential.
+    check(e[:, -1].min() - shift > 5, "upper band cutoff")
+    return count, shift, w @ kernel(e - shift, 0.015).sum(1) / 2
+
+
+def matched_controls():
+    """Use the lattice vectors and tensor residuals from each separate static output."""
+    coords = load("coordinates.json")
+    controls = load("ga_statics.json")
+    pairs = csv("Al_Ga")
+    summary = pd.read_csv(T / "control_DOS.csv").set_index("id")
+    results = []
+    check(set(controls) == set(pairs.id) == set(summary.index), "paired control IDs")
+    with np.load(D / "paired_spectra.npz", allow_pickle=False) as spec:
+        for pair in pairs.itertuples():
+            a, g = coords[pair.id]["static"], controls[pair.id]
+            check(["Ga" if s == "Al" else s for s in a["symbols"]] == g["symbols"], pair.id)
+            for obj, area in [(a, pair.Al_A2), (g, pair.Ga_A2)]:
+                close(np.linalg.norm(np.cross(*obj["cell"][:2])), area, 1e-6)
+            close(np.linalg.norm(g["forces"], axis=1).max(), pair.Ga_force, 1e-6)
+            close(abs(np.linalg.eigvalsh(g["stress"])).max(), pair.Ga_stress, 1e-6)
+            if pair.Al_smearing != "fd" or pair.Ga_smearing != "fd":
+                continue
+            check(pair.Al_width_Ry == pair.Ga_width_Ry == 0.005, pair.id)
+            differences = summary.loc[pair.id]
+            row = dict(
+                id=pair.id,
+                passes_both=int(differences.passes_both),
+                delta5=differences["delta_0.005"],
+                delta15=differences["delta_0.015"],
+            )
+            for el in ("Al", "Ga"):
+                name = pair.id + "_" + el
+                n, shift, value = refilled_pair(spec[name + "_en"], spec[name + "_kw"][:, 3])
+                row[el + "_count"], row[el + "_shift_eV"], row[el + "_refilled"] = (
+                    n,
+                    shift,
+                    value,
+                )
+            row["delta15_refilled"] = row["Al_refilled"] - row["Ga_refilled"]
+            row["reversal_fixed"] = int(row["delta5"] * row["delta15"] < 0)
+            row["reversal_refilled"] = int(row["delta5"] * row["delta15_refilled"] < 0)
+            results.append(row)
+    put("paired_refilling", results)
+    print(f"Recomputed {len(pairs)} paired geometries. Refilled {len(results)} FD pairs.")
+
+
+def sampling_values(e, w):
+    """Measure the proximity of eigenvalues to zero without estimating an unsampled crossing."""
+    scale = HA * 0.005 / 2
+    half_width = 2 * np.arccosh(np.sqrt(2)) * scale
+    span = (e.min(0) <= 0) & (e.max(0) >= 0)
+    weight = kernel(e, 0.005) * w[:, None]
+    distance = np.abs(e)
+    check(span.any() and weight.sum() > 0, "sampling support")
+    return dict(
+        n_span=int(span.sum()),
+        nearest_meV=1000 * distance.min(),
+        nearest_span_meV=1000 * distance[:, span].min(),
+        scale_meV=1000 * scale,
+        half_width_meV=1000 * half_width,
+        fraction_scale=weight[distance <= scale].sum() / weight.sum(),
+        fraction_half_width=weight[distance <= half_width].sum() / weight.sum(),
+    )
+
+
+def optical_selection():
+    """Compare recorded probes with subsets using the static that generated each spectrum."""
+    probes = csv("directions").set_index("key")
+    screen = pd.read_csv(T / "decisions.csv").set_index("id")
+    summaries = {}
+    with np.load(D / "spectra.npz", allow_pickle=False) as spec:
+        for key, d in probes.iterrows():
+            check(d.base == screen.at[d.id, "run"], "different neutral job")
+            row = sampling_values(spec[key + "_E"][0], spec[key + "_kw"][:, 3])
+            reference = summaries.setdefault(d.id, row)
+            close(list(row.values()), list(reference.values()), 1e-6)
+    rows = [
+        dict(id=i, series="screen", run=screen.at[i, "run"], **v) for i, v in summaries.items()
+    ]
+    with np.load(D / "followup_spectra.npz", allow_pickle=False) as spectra:
+        for run in sorted(k[:-3] for k in spectra.files if k.endswith("_ev")):
+            row = sampling_values(spectra[run + "_ev"], spectra[run + "_kw"][:, 3])
+            rows.append(dict(id="T724", series="refined", run=run, **row))
+    put("energy_sampling", rows)
+    scores = pd.read_csv(T / "rank_bounds.csv").join(
+        screen[["residual_ok", "fd"]], on="id", validate="m:1"
+    )
+    results = []
+    for width, group in scores.groupby("width_Ry"):
+        r = group[group.residual_ok == 1]
+        # The index-01 comparison is descriptive. Probe order has no physical calibration.
+        sets = {
+            "all": group,
+            "R": r,
+            "R_FD": r[r.fd],
+            "one_index": group[group.key.str.endswith("_01")],
+        }
+        for name, subset in sets.items():
+            for metric in ("C_S", "D_S"):
+                low, high = metric + "_min", metric + "_max"
+                best = subset.loc[subset[low].idxmax()]
+                other = subset[subset.key != best.key]
+                runner = other.loc[other[high].idxmax()]
+                check(best[low] > runner[high], "overlapping rank bounds")
+                results.append(
+                    dict(
+                        width_Ry=width,
+                        criterion=name,
+                        metric=metric,
+                        designs=subset.id.nunique(),
+                        directions=len(subset),
+                        key=best.key,
+                        lower=best[low],
+                        upper=best[high],
+                        competing_key=runner.key,
+                        competing_upper=runner[high],
+                    )
+                )
+    put("selection", results)
+    print(
+        f"Compared sampled energies in {len(rows)} spectra and {len(results)} conditional orderings."
+    )
+
+
 def main():
     T.mkdir(exist_ok=True)
     audit_history()
@@ -822,6 +1057,10 @@ def main():
     refilling()
     historical()
     response()
+    rank_bounds()
+    sensitivity()
+    matched_controls()
+    optical_selection()
     diagnostics()
     frequencies()
     followup()

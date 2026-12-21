@@ -9,7 +9,7 @@ The workflow starts at the reduced data in `data/` and does not call Quantum ESP
 Use a fresh directory. The plotting and analysis programs overwrite their own output files. Use a copy if you have edited the tables or figures.
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/JackZH26/llm-al-o-workstation-screening.git
+git clone --branch v1.1.0 --depth 1 https://github.com/JackZH26/llm-al-o-workstation-screening.git
 cd llm-al-o-workstation-screening
 python3 -m venv .venv
 . .venv/bin/activate
@@ -34,9 +34,24 @@ python code/plots.py
 python code/verify.py
 ```
 
-The expected final line is `All scientific checks passed.` The scripts return a nonzero status on an assertion or comparison failure. The unmodified archive contains 30 input files, 29 generated tables, 69 CIFs and eight figure PDFs plus a preview. The analysis checks, among other quantities, 134 balanced energy comparisons, 35 paired controls, 190 direction–width records, 10 dynamical matrices and 24 harmonic sums.
+The expected final line is `All scientific checks passed.` The scripts return a nonzero status on an assertion or comparison failure. The unmodified archive contains 32 input files, 35 generated tables, 69 CIFs and nine figure PDFs plus a preview. The analysis checks, among other quantities, 134 balanced energy comparisons, 35 paired controls, 190 direction–width records, 10 dynamical matrices and 24 harmonic sums.
 
 To test regeneration without existing results, copy `data/` and `code/` alone to the same empty directory and run the four commands from there, using the prepared environment. The programs create `tables/`, `structures/` and `figures/` automatically. The manifest check applies only to the original distribution.
+
+## Inspect the dependence on the comparison set
+
+After rebuilding, the following example prints the leading direction for the contribution with the full denominator, then identifies the paired controls whose classification changes on restoring the electron count.
+
+```python
+import pandas as pd
+
+order = pd.read_csv("tables/selection.csv").query("metric == 'C_S'")
+print(order[["width_Ry", "criterion", "designs", "directions", "key", "lower", "upper"]])
+pairs = pd.read_csv("tables/paired_refilling.csv")
+print(pairs.loc[pairs.reversal_fixed != pairs.reversal_refilled, "id"].tolist())
+```
+
+The all-direction leader is `T723_02` at each width. With `R` applied the leaders are `T685_01` and `T713_01`. The two paired IDs are `T689` and `T711`. The meaning and limits of each comparison appear in [Methods](docs/methods.md).
 
 ## Environments
 

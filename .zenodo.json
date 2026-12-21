@@ -1,14 +1,14 @@
 {
   "title": "Reproducibility materials for LLM-assisted screening of Al–O superconductor candidates on a personal workstation",
   "upload_type": "dataset",
-  "description": "<p>Numerical data, crystal structures, analysis code and figures for a retrospective study of LLM-assisted first-principles materials screening on one workstation. The main sample consists of 67 structural designs, 55 reduced formulas and 705 electronic-structure attempts. The software reproduces recorded decision counts, constrained competing-phase calculations, paired Al/Ga density-of-states comparisons, finite-displacement diagnostics, direct phonon eigenvalues and conditional pairing estimates from reduced inputs.</p><p>The calculations concern hypothetical materials. No experimental synthesis, superconductivity or converged transition temperature is established. The release is independent of the earlier LiMgAlO2B2 benchmark archive.</p><p><strong>Licensing by component.</strong> Data, structures, figures and documentation are licensed CC BY 4.0. The analysis software in code/ and requirements.txt is licensed under MIT. Both texts are included under LICENSES/.</p>",
+  "description": "<p>Numerical data, crystal structures, analysis code and figures for a retrospective study of LLM-assisted first-principles materials screening on one workstation. The main sample consists of 67 structural designs, 55 reduced formulas and 705 electronic-structure attempts. The software reproduces recorded decision counts, constrained competing-phase calculations, paired Al/Ga density-of-states comparisons, finite-displacement diagnostics, direct phonon eigenvalues and conditional pairing estimates from reduced inputs. This version adds eligibility checks, rank contribution bounds, paired electron-count controls and explicit energy-sampling diagnostics.</p><p>The calculations concern hypothetical materials. No experimental synthesis, superconductivity or converged transition temperature is established. The release is independent of the earlier LiMgAlO2B2 benchmark archive.</p><p><strong>Licensing by component.</strong> Data, structures, figures and documentation are licensed CC BY 4.0. The analysis software in code/ and requirements.txt is licensed under MIT. Both texts are included under LICENSES/.</p>",
   "creators": [
     {
       "name": "Zhou, Jian",
       "affiliation": "JZ Institute of Science"
     }
   ],
-  "version": "1.0.0",
+  "version": "1.1.0",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",

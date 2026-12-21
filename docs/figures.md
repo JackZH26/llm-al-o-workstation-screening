@@ -12,6 +12,7 @@ The complete figures are vector PDFs with embedded fonts. The structure plates c
 | [Earlier examples](../figures/benchmarks.pdf) | Historical LiMg S2, NaMg O3 and BC structures. They are outside the 67-design sample. | `example_cells.json` |
 | [Pairing estimates](../figures/temperature.pdf) | Optical Γ and nonzero-q modes enter direct sums. Shading varies the Coulomb pseudopotential between 0.10 and 0.13. The center line uses 0.12. Lines connect recorded widths only. | `harmonic_estimates.csv` |
 | [Chronology and residuals](../figures/residuals.pdf) | Heights are nested counts. Five chronological groups contain 12 proposals each. The last contains seven. The second panel varies the force and stress limits conditional on recorded initial advancement. | `group_summary.csv`, `residual_sensitivity.csv` |
+| [Energy support and occupations](../figures/sampling.pdf) | Left, number of spectra with no sample within the indicated distance. Right, per-spin Al minus Ga DOS differences at 15 mRy, with orange diamonds for changes of sign between fixed chemical potential and fixed electron count. | `energy_sampling.csv`, `paired_refilling.csv` |
 
 ## Rendering choices
 

@@ -34,6 +34,20 @@ The release includes the archived tracked responses, selected rank contributions
 
 In contrast, the older Γ statistic measured a change of group variance at one point. Its mesh comparator used a single computed displacement sign. The older 15 positive labels, the 113 preflight plans and the 67 staged decisions are separate samples and must not be added to infer a total unique-material yield.
 
+## Energy coverage and the choice of comparison
+
+Let S contain the energy ranks that reach both sides of zero on the neutral mesh, including equality. Sorting energies by value at each point does not identify connected bands. A rank can span zero without a point near zero. For the 5 mRy derivative, we report the nearest sampled distance, the scale δ = 68.0285 meV and the half-maximum radius 2 arcosh(√2) δ = 119.9170 meV. The two fractional weights include both spins and both sides of zero. These radii illustrate sensitivity to sampling. A zero count inside one radius cannot establish an electronic gap.
+
+For a listed rank n the lower contribution is max(0, ηₙ − 0.00005) in eV Å⁻², reflecting the four-decimal precision. Summing these terms in S gives a lower bound on η_S. Subtract the listed lower contributions outside S from the rounded total plus 0.00005 to obtain an upper bound. This conservative enclosure permits omitted nonnegative contributions. It does not bound errors from branch assignment, mesh resolution or the physical model.
+
+The two scores are C_S = √(η_S / N) and D_S = √(η_S / N_S). The first keeps the whole denominator and measures a contribution in quadrature. The second changes the normalization. The historical all-rank floor has no calibration for D_S. The selection table requires a leader's lower bound to exceed every competing upper bound. R uses the neutral job that generated the displacements. A later refinement cannot qualify an earlier probe. Keeping index 01 tests availability, with no assumption that the first index is an unbiased physical choice.
+
+## Refilling and time attribution
+
+For each of 33 pairs initialized with Fermi–Dirac occupations, the neutral weighted occupation at 5 mRy gives an integer count within 10⁻⁶. At 15 mRy the solver for the chemical-potential shift maintains that count separately in each cell using its frozen eigenvalues. The two cold-smearing pairs are omitted. The highest stored rank remains more than 5 eV above the shifted potential at every representative. A change in electronic occupation in this diagnostic does not update the self-consistent potential. Sign changes in the two summaries refer to different comparisons. The primary comparison varies derivative width at fixed chemical potentials across 35 pairs. The additional test changes the chemical potentials at 15 mRy in the 33-pair subset.
+
+A later attempt must have the same design ID and a start time after the start of the matched static comparison. This counts work carried out after a flag, including useful tests and incomplete attempts. Adding the flagged time to all incomplete time would count some jobs twice. The ledger measures elapsed solver time and supports no estimate of the cost of an alternative search.
+
 ## Phonon and pairing calculations
 
 Force constants and masses retain the dynamical-file units of Quantum ESPRESSO. The code symmetrizes the mass-weighted matrix with its Hermitian conjugate. Signed wavenumbers are the sign of the eigenvalue times the square root of its absolute value times 109737.31568 cm⁻¹. Negative values represent imaginary modes. A projection perpendicular to mass-scaled translations is compared with the code's crystal acoustic sum rule for T724.

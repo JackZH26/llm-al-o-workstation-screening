@@ -8,8 +8,8 @@ authors:
     affiliation: JZ Institute of Science
     website: https://jzis.org/
 repository-code: https://github.com/JackZH26/llm-al-o-workstation-screening
-url: https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.0.0
-version: 1.0.0
+url: https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.1.0
+version: 1.1.0
 date-released: "2026-12-21"
 license:
   - CC-BY-4.0

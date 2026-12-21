@@ -547,6 +547,94 @@ def sensitivity():
     save(f, "residuals")
 
 
+def sampling():
+    a0 = read("energy_sampling").query("series == 'screen'")
+    c = read("paired_refilling")
+    f, (a, b) = plt.subplots(1, 2, figsize=(7.35, 3.12))
+    f.subplots_adjust(left=0.085, right=0.976, top=0.84, bottom=0.203, wspace=0.41)
+    panel(a, "a", "Energy coverage of 27 designs", side=-0.17)
+    panel(b, "b", "Al / Ga contrasts at 15 mRy", side=-0.195)
+    a.set(
+        xlim=(0, 140),
+        ylim=(-1.0, 28),
+        xticks=np.arange(0, 141, 20),
+        yticks=[0, 5, 10, 15, 20, 25],
+        xlabel=r"Distance from $E_\mathrm{F}$ (meV)",
+        ylabel="Designs with no sample inside",
+    )
+    for x, label, y in [
+        (a0.scale_meV.iloc[0], r"$\delta$", 26),
+        (a0.half_width_meV.iloc[0], "Half-max.", 19.3),
+    ]:
+        a.axvline(x, ymax=.68 if y!=26 else 1, lw=0.9, ls=":", c=grey)
+        a.text(
+            x + 2 if y == 26 else x - 2,
+            y,
+            label,
+            fontsize=7.3,
+            color=grey,
+            ha="left" if y == 26 else "right",
+            va="center",
+        )
+    for var, col, txt, ls in [
+        ("nearest_span_meV", orange, "Spanning ranks", "-"),
+        ("nearest_meV", blue, "All ranks", "--"),
+    ]:
+        vals = np.sort(a0[var].values)
+        a.step(
+            np.r_[0, vals, 140],
+            np.r_[len(vals), np.arange(len(vals) - 1, -1, -1), 0],
+            label=txt,
+            where="post",
+            color=col,
+            linestyle=ls,
+            lw=1.45,
+        )
+    a.legend(loc="upper right", bbox_to_anchor=(1.035, 1.005), fontsize=6.9, handlelength=1.6)
+    a.scatter(
+        [68.028, 68.028], [6, 7], s=17, c=[blue, orange], edgecolors="white", lw=0.45, zorder=5
+    )
+    tag(a, 68.028, 7, "7", 10, 13, orange)
+    tag(a, 68.028, 6, "6", -11, -16, blue)
+    a.yaxis.set_minor_locator(NullLocator())
+    lim = (-0.195, 0.27)
+    b.set(
+        xlim=lim,
+        ylim=(-0.165, 0.169),
+        yticks=[-0.15, -0.10, -0.05, 0, 0.05, 0.10, 0.15],
+        xticks=[-0.15, -0.05, 0.05, 0.15, 0.25],
+        xlabel=r"$\Delta N$ at fixed chemical potentials",
+        ylabel=r"$\Delta N$ at fixed electron counts",
+    )
+    b.axhline(0, color=grey, lw=0.82)
+    b.axvline(0, color=grey, lw=0.82)
+    b.plot(lim, lim, lw=0.9, ls="--", color=grey)
+    flips = c.reversal_fixed != c.reversal_refilled
+    b.scatter(
+        c.delta15[~flips],
+        c.delta15_refilled[~flips],
+        s=24,
+        c=teal,
+        edgecolors="white",
+        lw=0.52,
+        zorder=3,
+    )
+    b.scatter(
+        c.delta15[flips],
+        c.delta15_refilled[flips],
+        s=34,
+        marker="D",
+        c=orange,
+        edgecolors="white",
+        lw=0.55,
+        zorder=4,
+    )
+    for q in c[flips].itertuples():
+        tag(b, q.delta15, q.delta15_refilled, q.id, -8, 12 if q.id == "T689" else -13, orange)
+    b.text(0.033, 0.92, "33 pairs", transform=b.transAxes, size=7.55, color=grey)
+    save(f, "sampling")
+
+
 if __name__ == "__main__":
     overview()
     controls()
@@ -554,4 +642,5 @@ if __name__ == "__main__":
     phonons()
     temperatures()
     sensitivity()
-    print("Six statistical figures created from the portable tables.")
+    sampling()
+    print("Seven statistical figures created from the portable tables.")
