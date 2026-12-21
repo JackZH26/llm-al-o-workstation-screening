@@ -1,0 +1,40 @@
+{
+  "F": {
+    "E_hull_meV_per_atom": 179.1958,
+    "active_formulas": {
+      "REFBANK_LiB6C_Amm2": "LiB6C",
+      "REFBANK_LiBC_P63mmc": "LiBC",
+      "REFBANK_NaAlO2_Pna21": "NaAlO2",
+      "REFBANK_NaBC7_Amm2": "NaBC7",
+      "THB_gamma_LiAlO2_P41212": "AlO2Li"
+    },
+    "active_phases_cell_fractions": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    },
+    "candidate_Ha": -161.0640624856341,
+    "hull_Ha_per_formula": -161.14308638603373
+  },
+  "U": {
+    "E_hull_meV_per_atom": 180.1661,
+    "active_formulas": {
+      "REFBANK_LiB6C_Amm2": "LiB6C",
+      "REFBANK_LiBC_P63mmc": "LiBC",
+      "REFBANK_NaAlO2_Pna21": "NaAlO2",
+      "REFBANK_NaBC7_Amm2": "NaBC7",
+      "THB_gamma_LiAlO2_P41212": "AlO2Li"
+    },
+    "active_phases_cell_fractions": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    },
+    "candidate_Ha": -161.0636181535205,
+    "hull_Ha_per_formula": -161.14306993441392
+  }
+}

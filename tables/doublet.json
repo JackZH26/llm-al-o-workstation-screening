@@ -1,0 +1,13 @@
+{
+  "abs_cos_opt": 0.9999991496635462,
+  "heff_A": 0.007071067811864885,
+  "largest_neutral_splitting_eV": 4.082206103261932e-06,
+  "largest_off_axis_eV": -0.9935871926943735,
+  "max_minus_gap_eV": 0.257325856733228,
+  "max_neutral_eV": -0.09947071213895242,
+  "max_plus_gap_eV": 0.2582893502878661,
+  "min_axial_eV": -0.09948327200252254,
+  "min_minus_gap_eV": 0.2573236218763586,
+  "min_plus_gap_eV": 0.25828256500086505,
+  "weight_axis": 0.015625
+}

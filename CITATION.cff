@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite this version of the dataset and analysis software when using these materials."
+title: "Reproducibility materials for LLM-assisted screening of Al–O superconductor candidates on a personal workstation"
+type: dataset
+authors:
+  - family-names: Zhou
+    given-names: Jian
+    affiliation: JZ Institute of Science
+    website: https://jzis.org/
+repository-code: https://github.com/JackZH26/llm-al-o-workstation-screening
+url: https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.0.0
+version: 1.0.0
+date-released: "2026-12-21"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - computational materials science
+  - density functional theory
+  - superconductivity
+  - aluminum oxides
+  - electron-phonon coupling
+  - large language models
+  - reproducibility
+abstract: >-
+  Selected computational data and software for a retrospective analysis of
+  67 proposed Al–O structures and earlier benchmarks. The release includes
+  solver records, structural coordinates, paired electronic spectra, optical
+  displacements, force matrices, direct phonon sums and offline reproduction
+  scripts. No experimental superconductivity is claimed. Code is licensed
+  under MIT. Data, figures, structures and documentation use CC BY 4.0.

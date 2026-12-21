@@ -1,0 +1,2362 @@
+{
+  "T655": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 1,
+      "O": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/4",
+          "CSE_alternate_AlB2": "1/4",
+          "LiB3_P4mbm": "1/8",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -54.29391426628075,
+        "end_mix_Ha": -54.36168098580373,
+        "mix_Ha": -54.36168098580373
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/4",
+          "CSE_alternate_AlB2": "1/4",
+          "LiB3_P4mbm": "1/8",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -54.29343539057158,
+        "end_mix_Ha": -54.3615790055498,
+        "mix_Ha": -54.3615790055498
+      }
+    }
+  },
+  "T656": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 2,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_carbide": "1/8",
+          "CSE_graphite": "1/16",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_B4C_R3barM": "1/8",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -173.2902406038042,
+        "end_mix_Ha": -173.48273497415602,
+        "mix_Ha": -173.4679473486367
+      },
+      "U": {
+        "active": {
+          "CSE_carbide": "1/8",
+          "CSE_graphite": "1/16",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_B4C_R3barM": "1/8",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -173.28782696762647,
+        "end_mix_Ha": -173.482675927172,
+        "mix_Ha": -173.46792387127638
+      }
+    }
+  },
+  "T657": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "Li5AlO4_Pmmn": "1/8",
+          "LiAl_Fd3m": "1/8",
+          "LiB3_P4mbm": "1/4",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -171.1006067615746,
+        "end_mix_Ha": -171.17357038235323,
+        "mix_Ha": -171.14776559061087
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "Li5AlO4_Pmmn": "1/8",
+          "LiAl_Fd3m": "1/8",
+          "LiB3_P4mbm": "1/4",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -171.09919988795536,
+        "end_mix_Ha": -171.17352999430338,
+        "mix_Ha": -171.14763626815613
+      }
+    }
+  },
+  "T658": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 4,
+      "N": 1,
+      "O": 3
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/16",
+          "Li5AlO4_Pmmn": "1/8",
+          "REFBANK_LiBC_P63mmc": "7/8",
+          "THB_gamma_LiAlO2_P41212": "1/4",
+          "VNB_AlN": "3/8",
+          "VNB_hBN_fine": "1/8"
+        },
+        "candidate_Ha": -166.319009390802,
+        "end_mix_Ha": -166.4422256637773,
+        "mix_Ha": -166.44222566377732
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/16",
+          "Li5AlO4_Pmmn": "1/8",
+          "REFBANK_LiBC_P63mmc": "7/8",
+          "THB_gamma_LiAlO2_P41212": "1/4",
+          "VNB_AlN": "3/8",
+          "VNB_hBN_fine": "1/8"
+        },
+        "candidate_Ha": -166.31759775035493,
+        "end_mix_Ha": -166.4422154496557,
+        "mix_Ha": -166.4422154496557
+      }
+    }
+  },
+  "T659": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "H": 1,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/12",
+          "LiAl_Fd3m": "1/12",
+          "LiB3_P4mbm": "1/3",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/6"
+        },
+        "candidate_Ha": -103.9962309757816,
+        "end_mix_Ha": -104.07193812140369,
+        "mix_Ha": -104.07193812140369
+      },
+      "U": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/12",
+          "LiAl_Fd3m": "1/12",
+          "LiB3_P4mbm": "1/3",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/6"
+        },
+        "candidate_Ha": -103.99437878544148,
+        "end_mix_Ha": -104.07185826475133,
+        "mix_Ha": -104.07185826475133
+      }
+    }
+  },
+  "T660": {
+    "composition": {
+      "Al": 1,
+      "Ca": 3,
+      "Cu": 2,
+      "F": 2,
+      "O": 6
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaCu2O4_C2c": "1/4",
+          "REFBANK_CaCu3O4_Pm3n": "1/6",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "2/3"
+        },
+        "candidate_Ha": -519.41223779195,
+        "end_mix_Ha": -519.5149320050896,
+        "mix_Ha": -519.5149320050896
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaCu2O4_C2c": "1/4",
+          "REFBANK_CaCu3O4_Pm3n": "1/6",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "2/3"
+        },
+        "candidate_Ha": -519.4106945145274,
+        "end_mix_Ha": -519.5143923556478,
+        "mix_Ha": -519.5143923556478
+      }
+    }
+  },
+  "T661": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "H": 1,
+      "Li": 3,
+      "Mg": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/3",
+          "LiAl_Fd3m": "1/12",
+          "LiB3_P4mbm": "1/3",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -113.5696922192766,
+        "end_mix_Ha": -113.64087107805369,
+        "mix_Ha": -113.64087107805369
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/3",
+          "LiAl_Fd3m": "1/12",
+          "LiB3_P4mbm": "1/3",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -113.56888071110461,
+        "end_mix_Ha": -113.64073246042359,
+        "mix_Ha": -113.64073246042359
+      }
+    }
+  },
+  "T662": {
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "Cu": 2,
+      "F": 2,
+      "O": 6,
+      "Sr": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_CaCu3O4_Pm3n": "1/6",
+          "REFBANK_CaO_Fm3m": "2/3",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrCu2O4_I41a": "1/4",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -514.6504229424529,
+        "end_mix_Ha": -514.7329189363272,
+        "mix_Ha": -514.7329189363272
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaCu3O4_Pm3n": "1/6",
+          "REFBANK_CaO_Fm3m": "2/3",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrCu2O4_I41a": "1/4",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -514.6490954315344,
+        "end_mix_Ha": -514.7323708284307,
+        "mix_Ha": -514.7323708284307
+      }
+    }
+  },
+  "T663": {
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "F": 2,
+      "La": 2,
+      "Ni": 2,
+      "O": 7
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_corundum": "1/6",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_LaAlO3_R3c": "1/6",
+          "REFBANK_LaNiO3_R3c": "5/6",
+          "REFBANK_Ni_Fm3m": "1/3"
+        },
+        "candidate_Ha": -1053.885242554854,
+        "end_mix_Ha": -1053.987223543446,
+        "mix_Ha": -1053.987223543446
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -1053.8840255572843,
+        "end_mix_Ha": -1053.9852584865678,
+        "mix_Ha": -1053.9852584865678
+      }
+    }
+  },
+  "T664": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 1,
+      "Na": 2,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "11/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -250.6579143261801,
+        "end_mix_Ha": -250.76943247939369,
+        "mix_Ha": -250.7694324793937
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "11/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -250.6569620938068,
+        "end_mix_Ha": -250.76941648749812,
+        "mix_Ha": -250.76941648749812
+      }
+    }
+  },
+  "T665": {
+    "composition": {
+      "Al": 2,
+      "B": 4,
+      "H": 1,
+      "Li": 2,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_alternate_AlB2": "1/17",
+          "CSE_alternate_B6O_R3bm": "1/17",
+          "LiB3_P4mbm": "9/34",
+          "MTA_MgAl2O4_Fd3m": "33/68",
+          "REFBANK_MgH2_P42mnm": "1/68",
+          "THB_LiH": "16/17"
+        },
+        "candidate_Ha": -167.8399583678716,
+        "end_mix_Ha": -168.02981398066655,
+        "mix_Ha": -168.02791589735278
+      },
+      "U": {
+        "active": {
+          "CSE_alternate_AlB2": "1/17",
+          "CSE_alternate_B6O_R3bm": "1/17",
+          "LiB3_P4mbm": "9/34",
+          "MTA_MgAl2O4_Fd3m": "33/68",
+          "REFBANK_MgH2_P42mnm": "1/68",
+          "THB_LiH": "16/17"
+        },
+        "candidate_Ha": -167.83871707472696,
+        "end_mix_Ha": -168.02977744944624,
+        "mix_Ha": -168.0278758236299
+      }
+    }
+  },
+  "T666": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "H": 1,
+      "Li": 2,
+      "Mg": 2,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "4/5",
+          "LiB3_P4mbm": "1/5",
+          "MTA_MgB4_Pnma": "1/10",
+          "MTA_alternate_MgO_rocksalt": "8/5",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/20"
+        },
+        "candidate_Ha": -123.1281107432157,
+        "end_mix_Ha": -123.20200315336838,
+        "mix_Ha": -123.2020031533684
+      },
+      "U": {
+        "active": {
+          "CSE_al": "4/5",
+          "LiB3_P4mbm": "1/5",
+          "MTA_MgB4_Pnma": "1/10",
+          "MTA_alternate_MgO_rocksalt": "8/5",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/20"
+        },
+        "candidate_Ha": -123.12708385322638,
+        "end_mix_Ha": -123.20183489660366,
+        "mix_Ha": -123.20183489660366
+      }
+    }
+  },
+  "T667": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 2,
+      "Na": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -210.2548740144796,
+        "end_mix_Ha": -210.35601303852573,
+        "mix_Ha": -210.35601303852576
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -210.25374362499844,
+        "end_mix_Ha": -210.35599704663022,
+        "mix_Ha": -210.3559970466302
+      }
+    }
+  },
+  "T668": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 3,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -169.8712343774583,
+        "end_mix_Ha": -169.9424390294908,
+        "mix_Ha": -169.9424390294908
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -169.86964850727773,
+        "end_mix_Ha": -169.94240101820952,
+        "mix_Ha": -169.94240101820952
+      }
+    }
+  },
+  "T669": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 2,
+      "Li": 3,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "3/8",
+          "REFBANK_B4C_R3barM": "1/6",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -109.3645872651857,
+        "end_mix_Ha": -109.47132394288374,
+        "mix_Ha": -109.45673701683565
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "3/8",
+          "REFBANK_B4C_R3barM": "1/6",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -109.36348173424109,
+        "end_mix_Ha": -109.47132302343516,
+        "mix_Ha": -109.45668055920862
+      }
+    }
+  },
+  "T670": {
+    "composition": {
+      "Al": 1,
+      "F": 2,
+      "La": 2,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_corundum": "1/6",
+          "REFBANK_LaAlO3_R3c": "1/6",
+          "REFBANK_LaNiO3_R3c": "5/6",
+          "REFBANK_Ni_Fm3m": "1/3",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1051.509091810256,
+        "end_mix_Ha": -1051.598271709923,
+        "mix_Ha": -1051.598271709923
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1051.507747380655,
+        "end_mix_Ha": -1051.596306653045,
+        "mix_Ha": -1051.596306653045
+      }
+    }
+  },
+  "T672": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "Li": 3,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "Li3BO3_replacement": "1/12",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/15",
+          "REFBANK_LiBC_P63mmc": "13/30",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -166.8211993270957,
+        "end_mix_Ha": -166.99104148543324,
+        "mix_Ha": -166.99104148543324
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "Li3BO3_replacement": "1/12",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/15",
+          "REFBANK_LiBC_P63mmc": "13/30",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -166.81890533008718,
+        "end_mix_Ha": -166.9910034451988,
+        "mix_Ha": -166.9910034451988
+      }
+    }
+  },
+  "T673": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "H": 2,
+      "Li": 2,
+      "Mg": 2,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_MgB4_Pnma": "1/4",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "THB_LiH": "2"
+        },
+        "candidate_Ha": -123.7140819582859,
+        "end_mix_Ha": -123.79116661531444,
+        "mix_Ha": -123.79116661531442
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_MgB4_Pnma": "1/4",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "THB_LiH": "2"
+        },
+        "candidate_Ha": -123.7132381376505,
+        "end_mix_Ha": -123.79109598016832,
+        "mix_Ha": -123.79109598016832
+      }
+    }
+  },
+  "T674": {
+    "composition": {
+      "Al": 1,
+      "F": 2,
+      "La": 2,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_corundum": "1/6",
+          "REFBANK_LaAlO3_R3c": "1/6",
+          "REFBANK_LaNiO3_R3c": "5/6",
+          "REFBANK_Ni_Fm3m": "1/3",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1051.509897640864,
+        "end_mix_Ha": -1051.598271709923,
+        "mix_Ha": -1051.598271709923
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1051.5083825823415,
+        "end_mix_Ha": -1051.596306653045,
+        "mix_Ha": -1051.596306653045
+      }
+    }
+  },
+  "T676": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 2,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -116.6401691908435,
+        "end_mix_Ha": -116.73790716052198,
+        "mix_Ha": -116.73202714964492
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -116.63913964948131,
+        "end_mix_Ha": -116.73790624107221,
+        "mix_Ha": -116.73198913836124
+      }
+    }
+  },
+  "T677": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "11/24"
+        },
+        "candidate_Ha": -171.1177006282051,
+        "end_mix_Ha": -171.17357038235323,
+        "mix_Ha": -171.17357038235323
+      },
+      "U": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "11/24"
+        },
+        "candidate_Ha": -171.1168753891296,
+        "end_mix_Ha": -171.17352999430338,
+        "mix_Ha": -171.17352999430338
+      }
+    }
+  },
+  "T678": {
+    "composition": {
+      "Al": 1,
+      "La": 2,
+      "Ni": 2,
+      "O": 8,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_SrNiO2_Cmcm": "1/2"
+        },
+        "candidate_Ha": -1023.585221073651,
+        "end_mix_Ha": -1023.6855869125473,
+        "mix_Ha": -1023.6855869125473
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_SrNiO2_Cmcm": "1/2"
+        },
+        "candidate_Ha": -1023.5836696890464,
+        "end_mix_Ha": -1023.6834021410043,
+        "mix_Ha": -1023.6834021410043
+      }
+    }
+  },
+  "T679": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "H": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -171.6619691097258,
+        "end_mix_Ha": -171.7734323098215,
+        "mix_Ha": -171.7734323098215
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -171.6615019046601,
+        "end_mix_Ha": -171.77343202381408,
+        "mix_Ha": -171.77343202381408
+      }
+    }
+  },
+  "T680": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 3,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -163.7622411264785,
+        "end_mix_Ha": -163.92354380437064,
+        "mix_Ha": -163.92354380437064
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -163.76094418231042,
+        "end_mix_Ha": -163.92354351836445,
+        "mix_Ha": -163.92354351836445
+      }
+    }
+  },
+  "T681": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 3,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -163.7944689118129,
+        "end_mix_Ha": -163.92354380437064,
+        "mix_Ha": -163.92354380437064
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -163.79377350676958,
+        "end_mix_Ha": -163.92354351836445,
+        "mix_Ha": -163.92354351836445
+      }
+    }
+  },
+  "T682": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 1,
+      "H": 2,
+      "Li": 3,
+      "Mg": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "2"
+        },
+        "candidate_Ha": -120.1726455622524,
+        "end_mix_Ha": -120.27232309431012,
+        "mix_Ha": -120.27232309431012
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "2"
+        },
+        "candidate_Ha": -120.1706667080581,
+        "end_mix_Ha": -120.27226404732372,
+        "mix_Ha": -120.27226404732372
+      }
+    }
+  },
+  "T683": {
+    "composition": {
+      "Al": 1,
+      "F": 3,
+      "La": 1,
+      "Ni": 2,
+      "O": 6,
+      "Sr": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "3/2"
+        },
+        "candidate_Ha": -860.923663516257,
+        "end_mix_Ha": -861.0276802784549,
+        "mix_Ha": -861.0276802784549
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "3/2"
+        },
+        "candidate_Ha": -860.9217112910147,
+        "end_mix_Ha": -861.0266578689007,
+        "mix_Ha": -861.0266578689007
+      }
+    }
+  },
+  "T684": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "11/24"
+        },
+        "candidate_Ha": -171.1175670386259,
+        "end_mix_Ha": -171.17357038235323,
+        "mix_Ha": -171.17357038235323
+      },
+      "U": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "11/24"
+        },
+        "candidate_Ha": -171.11646419808488,
+        "end_mix_Ha": -171.17352999430338,
+        "mix_Ha": -171.17352999430338
+      }
+    }
+  },
+  "T685": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 1,
+      "H": 1,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "5/24"
+        },
+        "candidate_Ha": -110.0611485276652,
+        "end_mix_Ha": -110.11326999705653,
+        "mix_Ha": -110.11326999705655
+      },
+      "U": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "5/24"
+        },
+        "candidate_Ha": -110.06014986305813,
+        "end_mix_Ha": -110.11322960900547,
+        "mix_Ha": -110.11322960900547
+      }
+    }
+  },
+  "T686": {
+    "composition": {
+      "Al": 1,
+      "F": 2,
+      "La": 2,
+      "Ni": 2,
+      "O": 6,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_Ni_Fm3m": "1",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1030.669961020686,
+        "end_mix_Ha": -1030.7924202397421,
+        "mix_Ha": -1030.7924202397421
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_Ni_Fm3m": "1",
+          "REFBANK_SrF2_Fm3m": "1"
+        },
+        "candidate_Ha": -1030.6685257371741,
+        "end_mix_Ha": -1030.7904960679577,
+        "mix_Ha": -1030.7904960679577
+      }
+    }
+  },
+  "T687": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 5,
+      "O": 5
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/16",
+          "Li3BO3_replacement": "1/16",
+          "Li5AlO4_Pmmn": "1/16",
+          "REFBANK_LiBC_P63mmc": "7/8",
+          "THB_gamma_LiAlO2_P41212": "15/32"
+        },
+        "candidate_Ha": -205.2731869936215,
+        "end_mix_Ha": -205.39955232880607,
+        "mix_Ha": -205.39955232880607
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/16",
+          "Li3BO3_replacement": "1/16",
+          "Li5AlO4_Pmmn": "1/16",
+          "REFBANK_LiBC_P63mmc": "7/8",
+          "THB_gamma_LiAlO2_P41212": "15/32"
+        },
+        "candidate_Ha": -205.27188456167207,
+        "end_mix_Ha": -205.39954211468444,
+        "mix_Ha": -205.39954211468438
+      }
+    }
+  },
+  "T688": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 1,
+      "Li": 3,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -108.8157242804458,
+        "end_mix_Ha": -108.88801865507116,
+        "mix_Ha": -108.8821386441941
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -108.8152729743048,
+        "end_mix_Ha": -108.88801773562258,
+        "mix_Ha": -108.88210063291162
+      }
+    }
+  },
+  "T689": {
+    "composition": {
+      "Al": 1,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -857.4050949882645,
+        "end_mix_Ha": -857.4583633726108,
+        "mix_Ha": -857.458363372611
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -857.4011534227513,
+        "end_mix_Ha": -857.4554033003429,
+        "mix_Ha": -857.4554033003429
+      }
+    }
+  },
+  "T690": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 3,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/2",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/20",
+          "REFBANK_LiBC_P63mmc": "9/20",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -180.6827668200324,
+        "end_mix_Ha": -180.7398171781669,
+        "mix_Ha": -180.73981717816687
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/2",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/20",
+          "REFBANK_LiBC_P63mmc": "9/20",
+          "THB_gamma_LiAlO2_P41212": "3/8"
+        },
+        "candidate_Ha": -180.68189006473838,
+        "end_mix_Ha": -180.73971456993638,
+        "mix_Ha": -180.73971456993638
+      }
+    }
+  },
+  "T691": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "H": 1,
+      "Li": 3,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -181.2071380447205,
+        "end_mix_Ha": -181.3326234796068,
+        "mix_Ha": -181.3326234796068
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/3",
+          "MTA_MgAl2O4_Fd3m": "1/6",
+          "MTA_alternate_MgO_rocksalt": "2/3",
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -181.20545179991703,
+        "end_mix_Ha": -181.3325644326216,
+        "mix_Ha": -181.3325644326216
+      }
+    }
+  },
+  "T692": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 2,
+      "Li": 3,
+      "Mg": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_al": "1/2",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/20",
+          "REFBANK_LiBC_P63mmc": "19/20",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -131.4716697320636,
+        "end_mix_Ha": -131.5268905256749,
+        "mix_Ha": -131.5268905256749
+      },
+      "U": {
+        "active": {
+          "CSE_al": "1/2",
+          "LiB3_P4mbm": "1/8",
+          "MTA_alternate_MgO_rocksalt": "1",
+          "REFBANK_LiB6C_Amm2": "1/20",
+          "REFBANK_LiBC_P63mmc": "19/20",
+          "THB_gamma_LiAlO2_P41212": "1/8"
+        },
+        "candidate_Ha": -131.4705527827942,
+        "end_mix_Ha": -131.5267874577201,
+        "mix_Ha": -131.5267874577201
+      }
+    }
+  },
+  "T693": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 3,
+      "Na": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -211.5221002531094,
+        "end_mix_Ha": -211.59660093714376,
+        "mix_Ha": -211.5966009371438
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -211.52090944669416,
+        "end_mix_Ha": -211.59636039089952,
+        "mix_Ha": -211.59636039089952
+      }
+    }
+  },
+  "T694": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "H": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -177.7170734382806,
+        "end_mix_Ha": -177.79820754581868,
+        "mix_Ha": -177.79820754581868
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -177.71622741376711,
+        "end_mix_Ha": -177.7982066263701,
+        "mix_Ha": -177.7982066263701
+      }
+    }
+  },
+  "T695": {
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -859.7857727417975,
+        "end_mix_Ha": -859.8476116134332,
+        "mix_Ha": -859.8476116134331
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -859.7838754596762,
+        "end_mix_Ha": -859.8446515411642,
+        "mix_Ha": -859.8446515411642
+      }
+    }
+  },
+  "T696": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 2,
+      "Li": 3,
+      "Na": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "4/5",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -162.3123650538918,
+        "end_mix_Ha": -162.38367428465182,
+        "mix_Ha": -162.3836742846518
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "4/5",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -162.31136698608384,
+        "end_mix_Ha": -162.38343327868324,
+        "mix_Ha": -162.38343327868324
+      }
+    }
+  },
+  "T697": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 2,
+      "H": 1,
+      "Li": 5,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "5/24"
+        },
+        "candidate_Ha": -129.7586590360438,
+        "end_mix_Ha": -129.81053223531205,
+        "mix_Ha": -129.81053223531208
+      },
+      "U": {
+        "active": {
+          "Li5AlO4_Pmmn": "1/24",
+          "LiAl_Fd3m": "1/24",
+          "LiB3_P4mbm": "1/6",
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "5/24"
+        },
+        "candidate_Ha": -129.7576044737221,
+        "end_mix_Ha": -129.81049138753673,
+        "mix_Ha": -129.8104913875367
+      }
+    }
+  },
+  "T698": {
+    "composition": {
+      "Al": 1,
+      "F": 1,
+      "La": 2,
+      "Ni": 2,
+      "O": 8,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2"
+        },
+        "candidate_Ha": -1048.006261452726,
+        "end_mix_Ha": -1048.0497892372096,
+        "mix_Ha": -1048.0497892372096
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2"
+        },
+        "candidate_Ha": -1048.0040364342,
+        "end_mix_Ha": -1048.0477615209481,
+        "mix_Ha": -1048.0477615209481
+      }
+    }
+  },
+  "T699": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 3,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "9/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -189.573508732129,
+        "end_mix_Ha": -189.63970126774632,
+        "mix_Ha": -189.63970126774632
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "9/10",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -189.5727837674627,
+        "end_mix_Ha": -189.63966279674077,
+        "mix_Ha": -189.63966279674077
+      }
+    }
+  },
+  "T700": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 3,
+      "H": 1,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -128.5146872133198,
+        "end_mix_Ha": -128.58528089332668,
+        "mix_Ha": -128.58528089332668
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -128.51398558186386,
+        "end_mix_Ha": -128.58527951415383,
+        "mix_Ha": -128.58527951415383
+      }
+    }
+  },
+  "T701": {
+    "composition": {
+      "Al": 1,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -857.3987211325571,
+        "end_mix_Ha": -857.4583633726108,
+        "mix_Ha": -857.458363372611
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrAl2O4_Cc": "1/4",
+          "REFBANK_SrF2_Fm3m": "1",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -857.3967206086724,
+        "end_mix_Ha": -857.4554033003429,
+        "mix_Ha": -857.4554033003429
+      }
+    }
+  },
+  "T702": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 3,
+      "Li": 3,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "9/10",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -120.6670111479759,
+        "end_mix_Ha": -120.7295123769988,
+        "mix_Ha": -120.7295123769988
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "9/10",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -120.66532352315599,
+        "end_mix_Ha": -120.72947390599323,
+        "mix_Ha": -120.72947390599323
+      }
+    }
+  },
+  "T703": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 2,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -116.6425501316627,
+        "end_mix_Ha": -116.73790716052198,
+        "mix_Ha": -116.73790716052198
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -116.64080291572559,
+        "end_mix_Ha": -116.73790624107221,
+        "mix_Ha": -116.73790624107221
+      }
+    }
+  },
+  "T704": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 3,
+      "Li": 3,
+      "Na": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "49/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -229.9714305567977,
+        "end_mix_Ha": -230.05327527678125,
+        "mix_Ha": -230.05327527678128
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "49/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -229.9696867896353,
+        "end_mix_Ha": -230.05325882516144,
+        "mix_Ha": -230.05325882516144
+      }
+    }
+  },
+  "T705": {
+    "composition": {
+      "Al": 1,
+      "Ca": 2,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_HHB_O2_gas": "1/4",
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -862.1737804604148,
+        "end_mix_Ha": -862.229745795822,
+        "mix_Ha": -862.2297457958219
+      },
+      "U": {
+        "active": {
+          "CSE_HHB_O2_gas": "1/4",
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -862.1722116288829,
+        "end_mix_Ha": -862.2287233843917,
+        "mix_Ha": -862.2287233843917
+      }
+    }
+  },
+  "T706": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 3,
+      "H": 1,
+      "Li": 3,
+      "Na": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "REFBANK_NaAlO2_Pna21": "1/4",
+          "THB_H2_gas": "1/2"
+        },
+        "candidate_Ha": -168.8825971962458,
+        "end_mix_Ha": -168.99870033419467,
+        "mix_Ha": -168.99870033419467
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "REFBANK_NaAlO2_Pna21": "1/4",
+          "THB_H2_gas": "1/2"
+        },
+        "candidate_Ha": -168.88092972137704,
+        "end_mix_Ha": -168.99869895502172,
+        "mix_Ha": -168.99869895502172
+      }
+    }
+  },
+  "T707": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 4,
+      "Li": 3,
+      "Na": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "79/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -180.7613567072113,
+        "end_mix_Ha": -180.84034862428925,
+        "mix_Ha": -180.84034862428928
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "79/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -180.75956220313182,
+        "end_mix_Ha": -180.84033171294516,
+        "mix_Ha": -180.84033171294516
+      }
+    }
+  },
+  "T708": {
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7,
+      "Sr": 1
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -859.7696810222262,
+        "end_mix_Ha": -859.8476116134332,
+        "mix_Ha": -859.8476116134331
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/4",
+          "REFBANK_SrF2_Fm3m": "1/2",
+          "REFBANK_SrNiO3_Pm3m": "1/2"
+        },
+        "candidate_Ha": -859.7668336127689,
+        "end_mix_Ha": -859.8446515411642,
+        "mix_Ha": -859.8446515411642
+      }
+    }
+  },
+  "T709": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 3,
+      "Li": 5,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -124.4874168288249,
+        "end_mix_Ha": -124.5877956659728,
+        "mix_Ha": -124.5877956659728
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -124.48575888266357,
+        "end_mix_Ha": -124.58779474652184,
+        "mix_Ha": -124.58779474652182
+      }
+    }
+  },
+  "T710": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 1,
+      "Mg": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "MTA_MgAl2O4_Fd3m": "1/2",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5"
+        },
+        "candidate_Ha": -172.1399284429959,
+        "end_mix_Ha": -172.24086051044662,
+        "mix_Ha": -172.24086051044662
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "MTA_MgAl2O4_Fd3m": "1/2",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5"
+        },
+        "candidate_Ha": -172.13860986952616,
+        "end_mix_Ha": -172.24082249916532,
+        "mix_Ha": -172.24082249916535
+      }
+    }
+  },
+  "T711": {
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "F": 1,
+      "La": 2,
+      "Ni": 2,
+      "O": 8
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1"
+        },
+        "candidate_Ha": -1050.377553814277,
+        "end_mix_Ha": -1050.4390374780317,
+        "mix_Ha": -1050.4390374780317
+      },
+      "U": {
+        "active": {
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1"
+        },
+        "candidate_Ha": -1050.3747049720191,
+        "end_mix_Ha": -1050.4370097617693,
+        "mix_Ha": -1050.4370097617693
+      }
+    }
+  },
+  "T712": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "H": 1,
+      "Li": 4,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -177.689235891292,
+        "end_mix_Ha": -177.79820754581868,
+        "mix_Ha": -177.79820754581868
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "1",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -177.6875370357881,
+        "end_mix_Ha": -177.7982066263701,
+        "mix_Ha": -177.7982066263701
+      }
+    }
+  },
+  "T713": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 3,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -169.8602239251799,
+        "end_mix_Ha": -169.9424390294908,
+        "mix_Ha": -169.9424390294908
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -169.86050866653184,
+        "end_mix_Ha": -169.94240101820952,
+        "mix_Ha": -169.94240101820952
+      }
+    }
+  },
+  "T714": {
+    "composition": {
+      "Al": 2,
+      "B": 2,
+      "C": 2,
+      "Li": 2,
+      "Na": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -210.283793430294,
+        "end_mix_Ha": -210.35601303852573,
+        "mix_Ha": -210.35601303852576
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "19/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "7/24"
+        },
+        "candidate_Ha": -210.28371742773163,
+        "end_mix_Ha": -210.35599704663022,
+        "mix_Ha": -210.3559970466302
+      }
+    }
+  },
+  "T715": {
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "C": 2,
+      "H": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_H2_gas": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -102.1043821256913,
+        "end_mix_Ha": -102.19886071436844,
+        "mix_Ha": -102.19886071436844
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "2/5",
+          "THB_H2_gas": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -102.1044018417406,
+        "end_mix_Ha": -102.19882270308716,
+        "mix_Ha": -102.19882270308716
+      }
+    }
+  },
+  "T716": {
+    "composition": {
+      "Al": 2,
+      "B": 3,
+      "C": 1,
+      "Li": 3,
+      "Na": 1,
+      "O": 4
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -211.5252965494229,
+        "end_mix_Ha": -211.59660093714376,
+        "mix_Ha": -211.5966009371438
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/5",
+          "REFBANK_LiBC_P63mmc": "3/10",
+          "REFBANK_Na_P63mmc": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/2"
+        },
+        "candidate_Ha": -211.52533504398357,
+        "end_mix_Ha": -211.59636039089952,
+        "mix_Ha": -211.59636039089952
+      }
+    }
+  },
+  "T717": {
+    "composition": {
+      "Al": 1,
+      "F": 1,
+      "La": 3,
+      "Ni": 2,
+      "O": 8
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_corundum": "1/6",
+          "REFBANK_LaAlO3_R3c": "1/6",
+          "REFBANK_LaNiO3_R3c": "5/6",
+          "REFBANK_LaOF_P4nmm": "1/2",
+          "REFBANK_Ni_Fm3m": "1/3"
+        },
+        "candidate_Ha": -1242.110295162082,
+        "end_mix_Ha": -1242.161954109044,
+        "mix_Ha": -1242.161954109044
+      },
+      "U": {
+        "active": {
+          "REFBANK_LaAlO3_R3c": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_LaOF_P4nmm": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -1242.1089243341385,
+        "end_mix_Ha": -1242.159989052166,
+        "mix_Ha": -1242.159989052166
+      }
+    }
+  },
+  "T718": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 4,
+      "Li": 2,
+      "Na": 2,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "6/35",
+          "REFBANK_LiBC_P63mmc": "29/35",
+          "REFBANK_NaAlO2_Pna21": "1/4",
+          "REFBANK_NaBC7_Amm2": "2/7",
+          "REFBANK_Na_P63mmc": "5/14"
+        },
+        "candidate_Ha": -221.1599313802058,
+        "end_mix_Ha": -221.24471737341213,
+        "mix_Ha": -221.2447173734121
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "6/35",
+          "REFBANK_LiBC_P63mmc": "29/35",
+          "REFBANK_NaAlO2_Pna21": "1/4",
+          "REFBANK_NaBC7_Amm2": "2/7",
+          "REFBANK_Na_P63mmc": "5/14"
+        },
+        "candidate_Ha": -221.159380188375,
+        "end_mix_Ha": -221.24451808157872,
+        "mix_Ha": -221.24451808157875
+      }
+    }
+  },
+  "T719": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 4,
+      "H": 1,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "7/5",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -140.8869085961161,
+        "end_mix_Ha": -141.0100799030669,
+        "mix_Ha": -141.0100799030669
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "7/5",
+          "THB_H2_gas": "1/2",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -140.88448363756132,
+        "end_mix_Ha": -141.01004097233704,
+        "mix_Ha": -141.01004097233707
+      }
+    }
+  },
+  "T720": {
+    "composition": {
+      "Al": 1,
+      "B": 4,
+      "C": 4,
+      "Li": 4,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "7/5",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -140.3685187823158,
+        "end_mix_Ha": -140.42677461525432,
+        "mix_Ha": -140.42677461525432
+      },
+      "U": {
+        "active": {
+          "CSE_graphite": "1/4",
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "7/5",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -140.3677789590185,
+        "end_mix_Ha": -140.4267356845245,
+        "mix_Ha": -140.42673568452446
+      }
+    }
+  },
+  "T721": {
+    "composition": {
+      "Al": 1,
+      "Ca": 2,
+      "F": 2,
+      "La": 1,
+      "Ni": 2,
+      "O": 7
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "CSE_HHB_O2_gas": "1/4",
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -862.1560640167951,
+        "end_mix_Ha": -862.229745795822,
+        "mix_Ha": -862.2297457958219
+      },
+      "U": {
+        "active": {
+          "CSE_HHB_O2_gas": "1/4",
+          "REFBANK_CaAl2O4_P21m": "1/4",
+          "REFBANK_CaF2_Fm3m": "1",
+          "REFBANK_CaO_Fm3m": "1/2",
+          "REFBANK_LaNiO3_R3c": "1/2",
+          "REFBANK_NiO_R3m_AFM": "1/2"
+        },
+        "candidate_Ha": -862.1531543702101,
+        "end_mix_Ha": -862.2287233843917,
+        "mix_Ha": -862.2287233843917
+      }
+    }
+  },
+  "T722": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 3,
+      "H": 2,
+      "Li": 5,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -136.366357451463,
+        "end_mix_Ha": -136.4351693987775,
+        "mix_Ha": -136.4351693987775
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiBC_P63mmc": "3/2",
+          "THB_H2_gas": "1/2",
+          "THB_LiH": "1",
+          "THB_gamma_LiAlO2_P41212": "1/4"
+        },
+        "candidate_Ha": -136.36578388076384,
+        "end_mix_Ha": -136.43516801960345,
+        "mix_Ha": -136.43516801960345
+      }
+    }
+  },
+  "T723": {
+    "composition": {
+      "Al": 1,
+      "B": 3,
+      "C": 3,
+      "Li": 2,
+      "Na": 1,
+      "O": 2
+    },
+    "solutions": {
+      "F": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "49/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -161.0640609093657,
+        "end_mix_Ha": -161.14308638603373,
+        "mix_Ha": -161.14308638603376
+      },
+      "U": {
+        "active": {
+          "REFBANK_LiB6C_Amm2": "1/10",
+          "REFBANK_LiBC_P63mmc": "49/60",
+          "REFBANK_NaAlO2_Pna21": "5/24",
+          "REFBANK_NaBC7_Amm2": "1/6",
+          "THB_gamma_LiAlO2_P41212": "1/24"
+        },
+        "candidate_Ha": -161.06361776572203,
+        "end_mix_Ha": -161.14306993441392,
+        "mix_Ha": -161.14306993441392
+      }
+    }
+  }
+}

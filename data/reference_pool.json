@@ -1,0 +1,3693 @@
+{
+  "AlB2": {
+    "F_Ha": -26.14985798728396,
+    "U_Ha": -26.149668865400706,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "dc2a6597b546a21eff497572c61bbbde3060abd2390f297a877178c0d3481f0c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_AlB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9852bb03f70b277da9ca048b2f152fd0255f5d18c64f049c15a4e9a7478293fd",
+    "wall_s": 4.8257
+  },
+  "AlF3": {
+    "F_Ha": -185.9170638864546,
+    "U_Ha": -185.9170638864546,
+    "composition": {
+      "Al": 2,
+      "F": 6
+    },
+    "input_sha256": "6a190e4ae20c73adfeba2fa15fb48e8834b848653fac3d892b2adfaeaf6684b1",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t406_ref_AlF3_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "ec79b7437454cb9f44b3d0829f88ef4848aaccc9d8bb758503ac3b393acac6a7",
+    "wall_s": 20.2631
+  },
+  "B2O3_P3121": {
+    "F_Ha": -207.3467489803162,
+    "U_Ha": -207.3467489803162,
+    "composition": {
+      "B": 6,
+      "O": 9
+    },
+    "input_sha256": "d12d36e515231798f52f94c6fd1f4ed2671cd7bb034c972f408247d8dfc52eb3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 4 0 0 0",
+    "run": "t387-fal-hull0_B2O3_P3121_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "dc85a3f9e09b59fe262c63d11675f4d62fd41fd6fd8f3ea896bea4b5c23f368e",
+    "wall_s": 131.1873
+  },
+  "B6O_R3bm": {
+    "F_Ha": -80.24774356897159,
+    "U_Ha": -80.24774356755076,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "da5e9039eee2d46fd8549b44bf701599adccb9429742252e6cf91a0c8ec543dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t387-fal-hull0_B6O_R3bm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "5cb9ad186b9b923a2e21f2024370a50c0a35c52fbfae37115ece197a4667e442",
+    "wall_s": 176.5453
+  },
+  "CSE_AlB2": {
+    "F_Ha": -26.14985798728396,
+    "U_Ha": -26.149668865400706,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "dc2a6597b546a21eff497572c61bbbde3060abd2390f297a877178c0d3481f0c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_AlB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9852bb03f70b277da9ca048b2f152fd0255f5d18c64f049c15a4e9a7478293fd",
+    "wall_s": 4.8257
+  },
+  "CSE_B2O3_P3121": {
+    "F_Ha": -207.3467489803162,
+    "U_Ha": -207.3467489803162,
+    "composition": {
+      "B": 6,
+      "O": 9
+    },
+    "input_sha256": "d12d36e515231798f52f94c6fd1f4ed2671cd7bb034c972f408247d8dfc52eb3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 4 0 0 0",
+    "run": "t387-fal-hull0_B2O3_P3121_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "dc85a3f9e09b59fe262c63d11675f4d62fd41fd6fd8f3ea896bea4b5c23f368e",
+    "wall_s": 131.1873
+  },
+  "CSE_B6O_R3bm": {
+    "F_Ha": -80.24774356897159,
+    "U_Ha": -80.24774356755076,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "da5e9039eee2d46fd8549b44bf701599adccb9429742252e6cf91a0c8ec543dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t387-fal-hull0_B6O_R3bm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "5cb9ad186b9b923a2e21f2024370a50c0a35c52fbfae37115ece197a4667e442",
+    "wall_s": 176.5453
+  },
+  "CSE_CO2_gas": {
+    "F_Ha": -50.88802187860605,
+    "U_Ha": -50.88802187860605,
+    "composition": {
+      "C": 1,
+      "O": 2
+    },
+    "input_sha256": "3800f99be5b3b51051aeda0fd0d156090a7ed4e8971e176522935724067c1364",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "r969_CO2_10",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "0ffc335f9a14134e8c4ebf7fb9f148f321db7afafbf6698eaafa568bf4abcc29",
+    "wall_s": 15.2844
+  },
+  "CSE_CO_gas": {
+    "F_Ha": -30.00744483938486,
+    "U_Ha": -30.00744483938486,
+    "composition": {
+      "C": 1,
+      "O": 1
+    },
+    "input_sha256": "40026a02c0172fe09a93afdc710b3ef0f3787b2b4cfc0da96910f1fde4f7a577",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "r967_CO_secant_10",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "5e0179618fd1ad3fde6a06e35998d905fdf6d90e2d3de36dbb8da868c5c305ed",
+    "wall_s": 50.4843
+  },
+  "CSE_HHB_O2_gas": {
+    "F_Ha": -41.52301512227098,
+    "U_Ha": -41.52301511477111,
+    "composition": {
+      "O": 2
+    },
+    "input_sha256": "38979945fc5b20485dcd89bece2d51060c37082b54e3b6ea3a839e0458ecd3ca",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "t387-fal-ref_O2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "49a1ece53be41c92882a94cf8276257daaf0f4119b231b5146501d14a260365f",
+    "wall_s": 80.7562
+  },
+  "CSE_T413_P2": {
+    "F_Ha": -47.01094371592622,
+    "U_Ha": -47.01043027462879,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "O": 1
+    },
+    "input_sha256": "967f68c88052d76f72367667558c25ed194ca4c4f2d1ade5ba21ce7cf6c3fea5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t413_P2_Al_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "42b0c42a2edb19af65bf725bf93a14adca34b1023bc602cac3d499a077641c04",
+    "wall_s": 25.3031
+  },
+  "CSE_al": {
+    "F_Ha": -19.7516772323428,
+    "U_Ha": -19.75150094940942,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "dd583d991ff96d02d7f076bcac37a45fff233643e656d9979d328da9cdd769be",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "16 16 16 0 0 0",
+    "run": "round-381-phase_al_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "8356be7c4b073d6ae74eca063d321ea9d1ec2e44102409605c03e77ab2465cf0",
+    "wall_s": 2.6788
+  },
+  "CSE_alphaB12": {
+    "F_Ha": -38.36232080938447,
+    "U_Ha": -38.362320765142144,
+    "composition": {
+      "B": 12
+    },
+    "input_sha256": "02cc921a45cf17bf7587f5a092a7078eb621c35747a0d352a9d72b293edd4b1c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_alphaB12_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e0aba9b928abd7265086992fb86f736a45ab71c3d74bbbbf03a435c4827c16d1",
+    "wall_s": 35.4059
+  },
+  "CSE_alternate_AlB2": {
+    "F_Ha": -26.15016813713237,
+    "U_Ha": -26.14999270092611,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "bc3fb771d96539bd73f1aa4930024db4181b325c751a3d1962a5eef2fe234d8d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t387-fal-hp_AlB2_P6mmm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "aeda08a42a4932180d0d5a78daa8da02599b35c55f2ae671e285b12d0f7331e3",
+    "wall_s": 7.4988
+  },
+  "CSE_alternate_B6O_R3bm": {
+    "F_Ha": -80.24774609771056,
+    "U_Ha": -80.24774609753135,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "d84b57d716d0c7b252ea0c3a364ab586006cb6c8ec253c7d3f0978df71c779ba",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_B6O_R3bm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "95a7b2a188c7c59d6412bbc5d6664f4a00f27101836dc86a99cc406ab6ef3b3d",
+    "wall_s": 105.9965
+  },
+  "CSE_alternate_al": {
+    "F_Ha": -19.75045410541652,
+    "U_Ha": -19.750131519242082,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "9d357dcdb6c63825d6e3fcf26f46f18515f14776cc7a094f647e7cf5fde26bdf",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 9 0 0 0",
+    "run": "t387-fal-hp_Al_fcc_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "acafbad4678fa6d7c258d29e6989dd2bd8028a289aa9d24350cf280537c3d5db",
+    "wall_s": 2.6878
+  },
+  "CSE_alternate_corundum": {
+    "F_Ha": -204.670673444794,
+    "U_Ha": -204.670673444794,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "1228d6210e03307537758c6ef781ec2b4ddc41aaddd4d07d84b9069ff8b2ffd2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_Al2O3_corundum_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "88cbf45ea3478f887f3e369833cd23a2dc26c243fb54f0c43bb8ef442c5b1089",
+    "wall_s": 55.5578
+  },
+  "CSE_carbide": {
+    "F_Ha": -106.6939588993065,
+    "U_Ha": -106.69395876101187,
+    "composition": {
+      "Al": 4,
+      "C": 3
+    },
+    "input_sha256": "9e285f1792bb1bc8c3d13d5983b5765603663a4261bbebfa7e59bcb2f8e2caa8",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_carbide_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "cbc9460f0fd132c9268b02c820556ef627f7855c4de7005efdb304c5392838a9",
+    "wall_s": 55.5602
+  },
+  "CSE_corundum": {
+    "F_Ha": -204.6706779281989,
+    "U_Ha": -204.6706779281989,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "f0f59512cc53d9c717b27df15562f2c68cc5517cfb8642bba02a1ba993682c84",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_corundum_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "787a3d25e281bf46b6bcf78ae1c3c95a73461b323ae9185827c3a6b9ce986ed0",
+    "wall_s": 35.3747
+  },
+  "CSE_graphite": {
+    "F_Ha": -36.88738846972073,
+    "U_Ha": -36.88723791605658,
+    "composition": {
+      "C": 4
+    },
+    "input_sha256": "3673ade69486621dd950fb83bc4bd5adb944035a05028c0cb5f23458e1f9c23a",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "p63-t1-ref_C_graphite_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "30456b56bbe2e09d405887beeedffbdcddca72a0c377f3f97be8f273af51d69a",
+    "wall_s": 5.3673
+  },
+  "CSE_host": {
+    "F_Ha": -344.0428846907057,
+    "U_Ha": -344.0428846907009,
+    "composition": {
+      "Al": 8,
+      "C": 2,
+      "O": 8
+    },
+    "input_sha256": "a9db867e050ed8970d78f0bd2e6e15389a91847c0875f4bac84cc1453dc4ae26",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 3 0 0 0",
+    "run": "round-381-phase_host_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "68382b979a64b2e8bdd00f96c6ca1178b1fef5d630cf0e1813e928fd86dc2313",
+    "wall_s": 55.5193
+  },
+  "Li": {
+    "F_Ha": -21.70881096494645,
+    "U_Ha": -21.708070898126056,
+    "composition": {
+      "Li": 3
+    },
+    "input_sha256": "31587a68a74e07e8a6bcdea0025da1d6e3126397e736d9e7cf461a7c383ea05c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "round-383-ref_Li_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "7ff9656493360c044b462ced554f2ad9453d479df8de2143e18dd6462fe796b9",
+    "wall_s": 126.1597
+  },
+  "Li2AlBO4": {
+    "F_Ha": -121.2066720203751,
+    "U_Ha": -121.2066720203751,
+    "composition": {
+      "Al": 1,
+      "B": 1,
+      "Li": 2,
+      "O": 4
+    },
+    "input_sha256": "2aa848e653687b363f4bfed7220593d80ca26890c3b9fe10b10f6475998e1e78",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_Li2AlBO4_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "d4a958c52cef07bdb0ccc92ec18e41fc552870811fe327c9bbb374c5b4d50c81",
+    "wall_s": 45.4705
+  },
+  "Li2Al_Cmcm": {
+    "F_Ha": -68.48497126108006,
+    "U_Ha": -68.48424397563362,
+    "composition": {
+      "Al": 2,
+      "Li": 4
+    },
+    "input_sha256": "5ecf6c8cce034515fc625a3f11d46d074db79655664ed588af2fe114353047a5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 6 0 0 0",
+    "run": "t387-fal-hull0_Li2Al_Cmcm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "ebb38ca62ae3c61a15f836ff0842a835cb38f42ec2505cf7f83b2784fd31a881",
+    "wall_s": 151.3166
+  },
+  "Li2O": {
+    "F_Ha": -35.43693802044296,
+    "U_Ha": -35.43693802044296,
+    "composition": {
+      "Li": 2,
+      "O": 1
+    },
+    "input_sha256": "a1e0eab894c96cb394096151827e07b2e21b339fa42e78d014748660f7c3c4a9",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "round-383-ref_Li2O_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "acb3ddbddca27a3ee56b982d398b6c8af52c08d7926d2d3f27b3f7b7784d2678",
+    "wall_s": 4.2943
+  },
+  "Li3BO3_replacement": {
+    "F_Ha": -351.0913216086902,
+    "U_Ha": -351.09132160868865,
+    "composition": {
+      "B": 4,
+      "Li": 12,
+      "O": 12
+    },
+    "input_sha256": "8626144c5f1bc0a90a5bf06ee3a84d617eedba289833ed0f1c8356d333db081e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 9 4 0 0 0",
+    "run": "t388-v11-Li3BO3_P21c_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "cb95d8e9bdbdad691eb64ed68a11895c290c01bf5823285e240a497519e1d1dd",
+    "wall_s": 247.1623
+  },
+  "Li5AlO4_Pmmn": {
+    "F_Ha": -279.5851177889058,
+    "U_Ha": -279.5851177889049,
+    "composition": {
+      "Al": 2,
+      "Li": 10,
+      "O": 8
+    },
+    "input_sha256": "b4d02d863ff60e663e2f8de2cb081206a94afddf4cf7edde0d07358bc1759b80",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 5 5 0 0 0",
+    "run": "t387-fal-hull0_Li5AlO4_Pmmn_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "2752b416ec47b296ad5843a2e2e2d11c2961c54a7c57595884966b20753ea3a5",
+    "wall_s": 534.4065
+  },
+  "LiAlO2_a": {
+    "F_Ha": -68.90805919054205,
+    "U_Ha": -68.90805919054196,
+    "composition": {
+      "Al": 1,
+      "Li": 1,
+      "O": 2
+    },
+    "input_sha256": "b5c3d5774ed64e2972abecd37f4b6dbe0d762761f6e4c6c5a71beb5df5757208",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "round-383-ref_LiAlO2_a_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "4c9abf4c088669cdb9d45ef5f3f87930133b925c406e68c0f3f03dc95593310e",
+    "wall_s": 15.2235
+  },
+  "LiAl_Fd3m": {
+    "F_Ha": -54.00196013859065,
+    "U_Ha": -54.00145147378625,
+    "composition": {
+      "Al": 2,
+      "Li": 2
+    },
+    "input_sha256": "187cb2ab4745bb1324838d4bc2860bcdfdb97de487773534f7354605309c9398",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "t387-fal-hull0_LiAl_Fd3m_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "61ade64a01efd2e72d272138cf814d473de98c1d772c70e5428d7d43e41f5f3a",
+    "wall_s": 20.2994
+  },
+  "LiB": {
+    "F_Ha": -20.89192267265527,
+    "U_Ha": -20.891555817677094,
+    "composition": {
+      "B": 2,
+      "Li": 2
+    },
+    "input_sha256": "51c7147fabaa98a0b9ecb725f59bf269be7cd228c799248b359ef41882982511",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 6 0 0 0",
+    "run": "round-383-ref_LiB_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "0b5c30c1e0e074eabd01c99205ce8d7eed23d79aa948cba75f04b25594f4fda0",
+    "wall_s": 4.8198
+  },
+  "LiB3_P4mbm": {
+    "F_Ha": -67.44900158448944,
+    "U_Ha": -67.44888918073728,
+    "composition": {
+      "B": 12,
+      "Li": 4
+    },
+    "input_sha256": "fe6a5224924a95745b62084a2f9564f7c0b20dedb4252d7cc9d4a7e1431ae00b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 7 0 0 0",
+    "run": "t387-fal-hull0_LiB3_P4mbm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "d0fc28247d9584519d5ed9116f353f11a1a29dafd20712a8c05fa8a4487e79d1",
+    "wall_s": 80.7815
+  },
+  "LiBO2_I42d": {
+    "F_Ha": -104.6129716367221,
+    "U_Ha": -104.6129716367221,
+    "composition": {
+      "B": 2,
+      "Li": 2,
+      "O": 4
+    },
+    "input_sha256": "d42b66b49302ce9a78f90e87597ffba5b39df82630a99131ea80741a8f47e71b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "t387-fal-hull0_LiBO2_I42d_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "1a262be013a50ed6f371b2f0d389271d528345995d9b90115aff7e3ac2b0e08a",
+    "wall_s": 55.5725
+  },
+  "LiBO2_P21c": {
+    "F_Ha": -209.232052085606,
+    "U_Ha": -209.232052085606,
+    "composition": {
+      "B": 4,
+      "Li": 4,
+      "O": 8
+    },
+    "input_sha256": "e07a0497184ec5213cc68d94a6c90f13961339849ca16d3414318206dca3fff6",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 5 5 0 0 0",
+    "run": "t387-fal-hull0_LiBO2_P21c_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "df0e84ef16380f7628104c2c71d2274a1b62654c4ee26042f2edd4c188fe8f34",
+    "wall_s": 524.2992
+  },
+  "LiF": {
+    "F_Ha": -31.68255618723039,
+    "U_Ha": -31.68255618723039,
+    "composition": {
+      "F": 1,
+      "Li": 1
+    },
+    "input_sha256": "0b9f9d1ddf9df80233393f717c7d314f226fc0cd8434128ac05d87ed4be78154",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t406_ref_LiF_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "56ec9d6a9054705b0440e9df34513ef0786ad717950f60d1ba7b8acadb712b00",
+    "wall_s": 2.6803
+  },
+  "MTA_AlB2": {
+    "F_Ha": -26.14985798728396,
+    "U_Ha": -26.149668865400706,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "dc2a6597b546a21eff497572c61bbbde3060abd2390f297a877178c0d3481f0c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_AlB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9852bb03f70b277da9ca048b2f152fd0255f5d18c64f049c15a4e9a7478293fd",
+    "wall_s": 4.8257
+  },
+  "MTA_B2O3_P3121": {
+    "F_Ha": -207.3467489803162,
+    "U_Ha": -207.3467489803162,
+    "composition": {
+      "B": 6,
+      "O": 9
+    },
+    "input_sha256": "d12d36e515231798f52f94c6fd1f4ed2671cd7bb034c972f408247d8dfc52eb3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 4 0 0 0",
+    "run": "t387-fal-hull0_B2O3_P3121_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "dc85a3f9e09b59fe262c63d11675f4d62fd41fd6fd8f3ea896bea4b5c23f368e",
+    "wall_s": 131.1873
+  },
+  "MTA_B6O_R3bm": {
+    "F_Ha": -80.24774356897159,
+    "U_Ha": -80.24774356755076,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "da5e9039eee2d46fd8549b44bf701599adccb9429742252e6cf91a0c8ec543dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t387-fal-hull0_B6O_R3bm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "5cb9ad186b9b923a2e21f2024370a50c0a35c52fbfae37115ece197a4667e442",
+    "wall_s": 176.5453
+  },
+  "MTA_Mg3B2O6_Pnnm": {
+    "F_Ha": -364.9249407598529,
+    "U_Ha": -364.9249407598529,
+    "composition": {
+      "B": 4,
+      "Mg": 6,
+      "O": 12
+    },
+    "input_sha256": "a233df33b559b198f5a8f2707b7ba6a9af184ee8ddfe8995411c17b42f6164d3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 6 4 0 0 0",
+    "run": "t387-fal-hull0_Mg3B2O6_Pnnm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "718182fedca1e5e6f459c21a0bdbcc04ccbf2606eef6c2d7e6ff5a6e0de5f262",
+    "wall_s": 579.701
+  },
+  "MTA_MgAl2O4_Fd3m": {
+    "F_Ha": -280.2375985249017,
+    "U_Ha": -280.2375985249017,
+    "composition": {
+      "Al": 4,
+      "Mg": 2,
+      "O": 8
+    },
+    "input_sha256": "5eb2952e90bfb1382a7bca0651d41ef1fa7333356d58e1ef77063c266c53e3d2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hull0_MgAl2O4_Fd3m_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "51cf072e7bca12e9fa0614a6a41bf26b95e196156cc9b8eabc04a1c09c1e133f",
+    "wall_s": 111.0278
+  },
+  "MTA_MgB2": {
+    "F_Ha": -23.21724066735156,
+    "U_Ha": -23.21681778309399,
+    "composition": {
+      "B": 2,
+      "Mg": 1
+    },
+    "input_sha256": "4162c45fe7387b62c11882b84b64ee8de40136ac62762cf6942ed4ebb85a5b41",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_MgB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9e698ab3d0a53ea51e0daf0a68a5a59ff741675266e5c1c7ab9bb3c28ad48e22",
+    "wall_s": 4.8224
+  },
+  "MTA_MgB4_Pnma": {
+    "F_Ha": -118.4880381755196,
+    "U_Ha": -118.48799067885606,
+    "composition": {
+      "B": 16,
+      "Mg": 4
+    },
+    "input_sha256": "69c771eaa403e00e259de89bfe982fa9418b46221fb101ddc484509d7a8d3108",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 6 4 0 0 0",
+    "run": "t387-fal-hull0_MgB4_Pnma_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "609339996e5ca976d891f8194a4892728938976fc4652fb62f0f9d04c610af7a",
+    "wall_s": 171.4649
+  },
+  "MTA_MgO": {
+    "F_Ha": -37.76883097370126,
+    "U_Ha": -37.76883097370124,
+    "composition": {
+      "Mg": 1,
+      "O": 1
+    },
+    "input_sha256": "c85fdd11c968c95a599d842ceb1ba735196fce6af87b3f85b659a2030d658d7e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "round-383-ref_MgO_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "58c912d269c5126af64a152a84f81f3a46620410eda69a1f839f3de978097449",
+    "wall_s": 8.0465
+  },
+  "MTA_Mg_hcp": {
+    "F_Ha": -33.61735550213113,
+    "U_Ha": -33.61690080955695,
+    "composition": {
+      "Mg": 2
+    },
+    "input_sha256": "d820368ea67800ff088744f8b27489afa0d20b11cc7e6167bc46b5ed7778e176",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 7 0 0 0",
+    "run": "t387-fal-hull0_Mg_hcp_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "4113cddd059ddf2f06201bba51fc89c0aae089526b2476829c0c79b133aef8bb",
+    "wall_s": 10.1991
+  },
+  "MTA_O2_gas": {
+    "F_Ha": -41.52301512227098,
+    "U_Ha": -41.52301511477111,
+    "composition": {
+      "O": 2
+    },
+    "input_sha256": "38979945fc5b20485dcd89bece2d51060c37082b54e3b6ea3a839e0458ecd3ca",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "t387-fal-ref_O2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "49a1ece53be41c92882a94cf8276257daaf0f4119b231b5146501d14a260365f",
+    "wall_s": 80.7562
+  },
+  "MTA_T413_P2": {
+    "F_Ha": -47.01094371592622,
+    "U_Ha": -47.01043027462879,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "O": 1
+    },
+    "input_sha256": "967f68c88052d76f72367667558c25ed194ca4c4f2d1ade5ba21ce7cf6c3fea5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t413_P2_Al_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "42b0c42a2edb19af65bf725bf93a14adca34b1023bc602cac3d499a077641c04",
+    "wall_s": 25.3031
+  },
+  "MTA_al": {
+    "F_Ha": -19.7516772323428,
+    "U_Ha": -19.75150094940942,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "dd583d991ff96d02d7f076bcac37a45fff233643e656d9979d328da9cdd769be",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "16 16 16 0 0 0",
+    "run": "round-381-phase_al_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "8356be7c4b073d6ae74eca063d321ea9d1ec2e44102409605c03e77ab2465cf0",
+    "wall_s": 2.6788
+  },
+  "MTA_alphaB12": {
+    "F_Ha": -38.36232080938447,
+    "U_Ha": -38.362320765142144,
+    "composition": {
+      "B": 12
+    },
+    "input_sha256": "02cc921a45cf17bf7587f5a092a7078eb621c35747a0d352a9d72b293edd4b1c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_alphaB12_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e0aba9b928abd7265086992fb86f736a45ab71c3d74bbbbf03a435c4827c16d1",
+    "wall_s": 35.4059
+  },
+  "MTA_alternate_AlB2": {
+    "F_Ha": -26.15016813713237,
+    "U_Ha": -26.14999270092611,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "bc3fb771d96539bd73f1aa4930024db4181b325c751a3d1962a5eef2fe234d8d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t387-fal-hp_AlB2_P6mmm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "aeda08a42a4932180d0d5a78daa8da02599b35c55f2ae671e285b12d0f7331e3",
+    "wall_s": 7.4988
+  },
+  "MTA_alternate_B6O_R3bm": {
+    "F_Ha": -80.24774609771056,
+    "U_Ha": -80.24774609753135,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "d84b57d716d0c7b252ea0c3a364ab586006cb6c8ec253c7d3f0978df71c779ba",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_B6O_R3bm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "95a7b2a188c7c59d6412bbc5d6664f4a00f27101836dc86a99cc406ab6ef3b3d",
+    "wall_s": 105.9965
+  },
+  "MTA_alternate_MgAl2O4_Fd3m": {
+    "F_Ha": -280.2375985248977,
+    "U_Ha": -280.2375985248977,
+    "composition": {
+      "Al": 4,
+      "Mg": 2,
+      "O": 8
+    },
+    "input_sha256": "7269970d2d8984c2e2461436c95081f3c1af94052af0c12c0d6e1a72dd584927",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_MgAl2O4_Fd3m_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "4abdfb1ca694a593f29dc71663c55838f28677d510d2c1e7b0aa68453e60c79f",
+    "wall_s": 111.0212
+  },
+  "MTA_alternate_MgB2_P6mmm": {
+    "F_Ha": -23.21713048199223,
+    "U_Ha": -23.216636421900994,
+    "composition": {
+      "B": 2,
+      "Mg": 1
+    },
+    "input_sha256": "2d5a55aba760ad15a1b9214875ed3acccf21dd621b9515c949b05b822ddd997b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 7 0 0 0",
+    "run": "t387-fal-hp_MgB2_P6mmm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "c0458c7dd5e8f162a89b3a24a3d95f8b91044bdb08e707bfa1a7b4ca50887c2d",
+    "wall_s": 4.2843
+  },
+  "MTA_alternate_MgO_rocksalt": {
+    "F_Ha": -37.76883184340248,
+    "U_Ha": -37.76883184340245,
+    "composition": {
+      "Mg": 1,
+      "O": 1
+    },
+    "input_sha256": "eab11d252b87d7f8357f4fef885fa56148310e74eef4812c379dfbfa6ab96ce1",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 9 0 0 0",
+    "run": "t387-fal-hp_MgO_rocksalt_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "6f57baa86f94352da524de7c74e0d6c5456eb3e9d15d3b2cbe4a52f85c0a421a",
+    "wall_s": 3.7585
+  },
+  "MTA_alternate_al": {
+    "F_Ha": -19.75045410541652,
+    "U_Ha": -19.750131519242082,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "9d357dcdb6c63825d6e3fcf26f46f18515f14776cc7a094f647e7cf5fde26bdf",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 9 0 0 0",
+    "run": "t387-fal-hp_Al_fcc_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "acafbad4678fa6d7c258d29e6989dd2bd8028a289aa9d24350cf280537c3d5db",
+    "wall_s": 2.6878
+  },
+  "MTA_alternate_corundum": {
+    "F_Ha": -204.670673444794,
+    "U_Ha": -204.670673444794,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "1228d6210e03307537758c6ef781ec2b4ddc41aaddd4d07d84b9069ff8b2ffd2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_Al2O3_corundum_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "88cbf45ea3478f887f3e369833cd23a2dc26c243fb54f0c43bb8ef442c5b1089",
+    "wall_s": 55.5578
+  },
+  "MTA_corundum": {
+    "F_Ha": -204.6706779281989,
+    "U_Ha": -204.6706779281989,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "f0f59512cc53d9c717b27df15562f2c68cc5517cfb8642bba02a1ba993682c84",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_corundum_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "787a3d25e281bf46b6bcf78ae1c3c95a73461b323ae9185827c3a6b9ce986ed0",
+    "wall_s": 35.3747
+  },
+  "PAC_trial_ABH1": {
+    "F_Ha": -54.87270131439297,
+    "U_Ha": -54.871555537697276,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "H": 1,
+      "Li": 1,
+      "O": 1
+    },
+    "input_sha256": "64c7d570d78602d1f1ff2e64f9141c950f813545c9199754abb0026e6bfe51a0",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t478_ABH1_Al_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "fa73f011e5f1af234541269d60f53001e7412b37b4522e1470769934dc32b545",
+    "wall_s": 35.4305
+  },
+  "REFBANK_B4C_R3barM": {
+    "F_Ha": -66.08400263424718,
+    "U_Ha": -66.08400263424387,
+    "composition": {
+      "B": 12,
+      "C": 3
+    },
+    "input_sha256": "d7847a9ce0572b026bc01d930b24456a6bac0a7fc1ae2ecaf19c46720745636d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_B4C_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "869c67b9bd6c2778fb933645d19dc173c47235bd3e6530cdfc923b2a000f74b0",
+    "wall_s": 20.2489
+  },
+  "REFBANK_BC_P63mmc": {
+    "F_Ha": -24.76844078054946,
+    "U_Ha": -24.768091300087146,
+    "composition": {
+      "B": 2,
+      "C": 2
+    },
+    "input_sha256": "ee5221bd3f83a0fdf8c3f8f4ee6ca695d7fc29f67153c51167f3183f9b696595",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 4 0 0 0",
+    "run": "refbank_BC_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "0558cf17ba60759f8d7423a35a00eca77c4564323c0397a261965c560c7b1d91",
+    "wall_s": 3.2287
+  },
+  "REFBANK_Ca2CuO3_Immm": {
+    "F_Ha": -244.2341081938447,
+    "U_Ha": -244.23266773116268,
+    "composition": {
+      "Ca": 2,
+      "Cu": 1,
+      "O": 3
+    },
+    "input_sha256": "8537194205f693814f15d3695eb432e07102a26fe1af1c220ee76df75f66795f",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_Ca2CuO3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "3c004504c0689ed02eb691aa2cbb57ca3be4b256fed4f9964476e63a18d372e6",
+    "wall_s": 40.4375
+  },
+  "REFBANK_CaAl2O4_P21m": {
+    "F_Ha": -321.5762062914887,
+    "U_Ha": -321.5762062914851,
+    "composition": {
+      "Al": 4,
+      "Ca": 2,
+      "O": 8
+    },
+    "input_sha256": "c9fcc52b960f414ccf13990cd719da2afc3aa375f6314c6c31edfa28f98937c9",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "3 2 2 0 0 0",
+    "run": "refbank_CaAl2O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "6813d24657dce165e96ccc501eab8fecc96866564be4f2580d7684209e9aac5e",
+    "wall_s": 25.2941
+  },
+  "REFBANK_CaCu2O4_C2c": {
+    "F_Ha": -667.8771275602586,
+    "U_Ha": -667.8770203654186,
+    "composition": {
+      "Ca": 2,
+      "Cu": 4,
+      "O": 8
+    },
+    "input_sha256": "674fcccbee8b0cdcae6420b8839d9898ac53eeb49a0d3b4a954b03ba11e0207d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "3 3 3 0 0 0",
+    "run": "refbank_CaCu2O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "ea1ca7bd29d22c3ab3a723c191eb7ccc799566fccab48fd4ef911c05e9becfe9",
+    "wall_s": 60.5867
+  },
+  "REFBANK_CaCu3O4_Pm3n": {
+    "F_Ha": -881.014820126738,
+    "U_Ha": -881.0117430223548,
+    "composition": {
+      "Ca": 2,
+      "Cu": 6,
+      "O": 8
+    },
+    "input_sha256": "76e18bdca66eee3b05231dd6b8eac1814fc758464e8f3033870c91cda7b1d6f7",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "3 3 3 0 0 0",
+    "run": "refbank_CaCu3O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "bae1e5e49236c7ac43af33ce52b41975166a8ad6ea8dad4e769ff334a980f243",
+    "wall_s": 20.2577
+  },
+  "REFBANK_CaCuO2_P4mmm": {
+    "F_Ha": -185.7938819388139,
+    "U_Ha": -185.79330111946737,
+    "composition": {
+      "Ca": 1,
+      "Cu": 1,
+      "O": 2
+    },
+    "input_sha256": "ad3e811515d9554ac7d89671ddb4548065503d6673efadd4676c9e5bb5b7616c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 10 0 0 0",
+    "run": "refbank_CaCuO2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "ffb30195a2322a878ab2bb28b338a2d2b4d77b8de329e9bdba88a7c526a60d51",
+    "wall_s": 20.2675
+  },
+  "REFBANK_CaF2_Fm3m": {
+    "F_Ha": -86.3549877826544,
+    "U_Ha": -86.35498778265419,
+    "composition": {
+      "Ca": 1,
+      "F": 2
+    },
+    "input_sha256": "0088f877edac06938662014a7d1bdab392cd712a5092057605027626b7896a5e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "refbank_CaF2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "c17ffb26c1cbaa2bc0f4dbdd46b26ec9c5f39ea1567ce40d6eb87ee4cc3d6ac5",
+    "wall_s": 6.9754
+  },
+  "REFBANK_CaLaAlO4_I4mm": {
+    "F_Ha": -370.1874095135814,
+    "U_Ha": -370.18740951358063,
+    "composition": {
+      "Al": 1,
+      "Ca": 1,
+      "La": 1,
+      "O": 4
+    },
+    "input_sha256": "974eff9aea239f11cc28b2b0db1bfb5248714f7eec9fc0e43815b1acb00fdb27",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_CaLaAlO4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "8a1db18f98fa16dd1dfb5dbd9d004bd8bd677fc0e4fa736ed98ed7dd98da94e1",
+    "wall_s": 30.3277
+  },
+  "REFBANK_CaO_Fm3m": {
+    "F_Ha": -58.4412111075631,
+    "U_Ha": -58.44121110756285,
+    "composition": {
+      "Ca": 1,
+      "O": 1
+    },
+    "input_sha256": "0d3bc2d6f99204a92f6dba12a8f227b5ee4b6fd79ce4349b92b70b9074c7b0e8",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "refbank_CaO_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "e695b3a0ec95d7fcc8f1eac17ab5688bf899739b7b678c19c8b2550b3fa89155",
+    "wall_s": 4.8233
+  },
+  "REFBANK_Ca_Fm3m": {
+    "F_Ha": -37.46294841335725,
+    "U_Ha": -37.46225654107096,
+    "composition": {
+      "Ca": 1
+    },
+    "input_sha256": "f5b7e763d18ea9ae46f789738a6acb7a672892ee6afa0634bf19833fa13d0b2b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 10 0 0 0",
+    "run": "refbank_Ca_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "c3fe61ea035c184359c79b8ed01296e4f1675d0d979274c1a7a30b5f35086d8b",
+    "wall_s": 9.6823
+  },
+  "REFBANK_Cu2O_Pn3m": {
+    "F_Ha": -467.8037269136665,
+    "U_Ha": -467.80370081893886,
+    "composition": {
+      "Cu": 4,
+      "O": 2
+    },
+    "input_sha256": "919e057a4fa3ffb5d79839e899d9e4575ea9dedf914b25782f0abda6401de5ad",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_Cu2O_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "43db2254f4adb25718c9dbfd3da2a8d8ea3ff541a36bae1cd9a59a758335314b",
+    "wall_s": 15.2311
+  },
+  "REFBANK_CuO_Cccm": {
+    "F_Ha": -254.7052552559377,
+    "U_Ha": -254.7042134009655,
+    "composition": {
+      "Cu": 2,
+      "O": 2
+    },
+    "input_sha256": "a2d56fc7c8148f5af98a1ad33900e6292dede104b471394cec6b2a88d5e9be74",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_CuO_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "041751c00f613f68dec8e53b0bc11a1cf93a53fdaefe6ef382f3d90b88dc22ac",
+    "wall_s": 9.6569
+  },
+  "REFBANK_Cu_Fm3m": {
+    "F_Ha": -106.5483705258531,
+    "U_Ha": -106.54816339050758,
+    "composition": {
+      "Cu": 1
+    },
+    "input_sha256": "22722475dbfce47c500283115cfa55092e5d02372ae262247be44132a8dec732",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "refbank_Cu_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "5250bc2b6ea3a032f2ffc8ed2e0e28cc7a0eac826f20aa8e9bb82d7fe5082941",
+    "wall_s": 4.828
+  },
+  "REFBANK_Ga2O3_C2m": {
+    "F_Ha": -955.9258673384746,
+    "U_Ha": -955.9258673352939,
+    "composition": {
+      "Ga": 4,
+      "O": 6
+    },
+    "input_sha256": "1c58bbd1b3f0e51f84e4bdbd63361ee09e97b6c40086f01ad37f5691f8e30dcc",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_Ga2O3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "09adcf3017bea16e743fdf8ab6c2d513ad8f2df8d7cb76721ab15a949da84340",
+    "wall_s": 75.676
+  },
+  "REFBANK_GaF3_Fd3m": {
+    "F_Ha": -1122.964726994142,
+    "U_Ha": -1122.964726994142,
+    "composition": {
+      "F": 12,
+      "Ga": 4
+    },
+    "input_sha256": "04c12cde7718c9871466fde1c6fd093b62c06de5b81b0f30e3fdd7d5995e9852",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_GaF3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "7c4c93da9e8522c931249986c019754e0aeb57a18a6172cc61b43bad1c622947",
+    "wall_s": 95.8505
+  },
+  "REFBANK_La2NiO4_I4mmm": {
+    "F_Ha": -713.5752830981968,
+    "U_Ha": -713.573533555075,
+    "composition": {
+      "La": 2,
+      "Ni": 1,
+      "O": 4
+    },
+    "input_sha256": "316abfe7d023dfe1347cbeb6255b01bbeafab7632e0714a9c4574753a11064ce",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_La2NiO4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "789d616161d6b43ba8a505e46f8dd06870e1329fa1065fac2089c08e7ebdee00",
+    "wall_s": 65.6342
+  },
+  "REFBANK_La2O3_P3barM1": {
+    "F_Ha": -521.1368443766551,
+    "U_Ha": -521.1368443766548,
+    "composition": {
+      "La": 2,
+      "O": 3
+    },
+    "input_sha256": "7ce282feb7ce2acb3e4ef6828b4a3993a37452660e6ae07d514391a4ca472932",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_La2O3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "83272a479ce6c7f3f1743e93379ad3fe84dab23e51acba572e0e56617d51ae28",
+    "wall_s": 55.5725
+  },
+  "REFBANK_La2O4_C2m": {
+    "F_Ha": -541.9133300118477,
+    "U_Ha": -541.9133300118472,
+    "composition": {
+      "La": 2,
+      "O": 4
+    },
+    "input_sha256": "f2d73f091314dd18caa556cb50fd6bc0d72e8cbf51ae862fd5429a84722e1bb9",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_La2O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "f2287a9d6615a98b3ae144b102a8e8b8da43bd17b32bf840476b7ffa1b5a1a60",
+    "wall_s": 60.5813
+  },
+  "REFBANK_LaAlO3_R3c": {
+    "F_Ha": -623.5038920150432,
+    "U_Ha": -623.5038920150431,
+    "composition": {
+      "Al": 2,
+      "La": 2,
+      "O": 6
+    },
+    "input_sha256": "278e2f320489fa9c1c75bc0121dcedf2d6d68c6927eb2edbce6568c9b9f0f2e6",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_LaAlO3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "7c93e82b5e60bdc342679528ea3dde91df45e760ee599882c4f6e86a7b79de36",
+    "wall_s": 55.5584
+  },
+  "REFBANK_LaNiO3_R3c": {
+    "F_Ha": -926.8674920138324,
+    "U_Ha": -926.865464297571,
+    "composition": {
+      "La": 2,
+      "Ni": 2,
+      "O": 6
+    },
+    "input_sha256": "ca3122fea18bfb1769f6ee9e152b014725a12bed5ff31c3aa49faa6e6ad2b6a2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "refbank_LaNiO3_scf2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "06d1c18a53594c6bf5f67e58cbb98a0cd7cb4785f413eae683c26aa4f8f4487a",
+    "wall_s": 171.467
+  },
+  "REFBANK_LaOF_P4nmm": {
+    "F_Ha": -549.059436696505,
+    "U_Ha": -549.059436696505,
+    "composition": {
+      "F": 2,
+      "La": 2,
+      "O": 2
+    },
+    "input_sha256": "80c96fd0e78d77bcad43287b4c2af9f572a6261e0afd79880ea33b461100700b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_LaOF_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "5f39a1ea9aed2e4bc1969103e6426dda91840d18f0d7198dd1b58037e99cbf80",
+    "wall_s": 35.3962
+  },
+  "REFBANK_La_P63mmc": {
+    "F_Ha": -916.4613130528685,
+    "U_Ha": -916.4576693153896,
+    "composition": {
+      "La": 4
+    },
+    "input_sha256": "c3a03df2f8b90dfbba10ffad3c20b266f099fca7f2bc53774810526ad9a6ae0f",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 4 0 0 0",
+    "run": "refbank_La_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "947f1710b88213b7f5cbd6e37956fe4499cfd0e9c7db794b71f26df4b677e0fe",
+    "wall_s": 70.6453
+  },
+  "REFBANK_Li2C2_Immm": {
+    "F_Ha": -32.91571191864943,
+    "U_Ha": -32.915711918648164,
+    "composition": {
+      "C": 2,
+      "Li": 2
+    },
+    "input_sha256": "355dd7e9a47fe4788e8dc9771d33a8e68b6847b3dda1383ed1e719482bc702a8",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_Li2C2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "3d41b3bfc392717911216093cfd2ebf31a367286ee56782d01efb6ef4b9f9603",
+    "wall_s": 9.1092
+  },
+  "REFBANK_Li3BN2_P42mnm": {
+    "F_Ha": -90.56746133655841,
+    "U_Ha": -90.5674613365583,
+    "composition": {
+      "B": 2,
+      "Li": 6,
+      "N": 4
+    },
+    "input_sha256": "8005967dabaf9114b34deab1c7b4679a87294d5b7c6ed545651e611fd8892f75",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 4 0 0 0",
+    "run": "refbank_Li3BN2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "47bd82f55f1af98cb1f6c6f5c2afcf11d34fbaf9a6d839d6afa9d406ce293da0",
+    "wall_s": 20.2742
+  },
+  "REFBANK_Li3N_P6mmm": {
+    "F_Ha": -31.8604700283674,
+    "U_Ha": -31.86046955360195,
+    "composition": {
+      "Li": 3,
+      "N": 1
+    },
+    "input_sha256": "90011d5cde16cd6f0ffb4bb2ac6a3f17384f3016772cbc48f4137d6b53e8b507",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_Li3N_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "56108348b48ee77f73f8009f456eb2b1999782d58815d9ca264cb2f9ca5ef4e2",
+    "wall_s": 8.6088
+  },
+  "REFBANK_LiB6C_Amm2": {
+    "F_Ha": -71.42404339961146,
+    "U_Ha": -71.42404334875336,
+    "composition": {
+      "B": 12,
+      "C": 2,
+      "Li": 2
+    },
+    "input_sha256": "0cd5584fdf32839d8795afac2d5bb7ef327ef21695c1a30d7cc654b3402acafc",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 5 5 0 0 0",
+    "run": "refbank_LiB6C_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "d05e20c9adefab53a79ffddd860927d3546e98b234e54f24102b35175fb9d47d",
+    "wall_s": 45.4659
+  },
+  "REFBANK_LiBC_P63mmc": {
+    "F_Ha": -39.39452447651105,
+    "U_Ha": -39.39452355706248,
+    "composition": {
+      "B": 2,
+      "C": 2,
+      "Li": 2
+    },
+    "input_sha256": "3713f0a9b073f79734410b15164e5f2d0fbe8e001e74a88d8c31ba0b419b6c17",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 4 0 0 0",
+    "run": "refbank_LiBC_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "2bd3bd16da322823a86b3dd222ed5c6380a57e68c7e851d8700db62ef6bca8d0",
+    "wall_s": 15.2364
+  },
+  "REFBANK_LiMgAlO2B2_S2_P3m1": {
+    "F_Ha": -92.09660746103245,
+    "U_Ha": -92.09614311352414,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 1,
+      "Mg": 1,
+      "O": 2
+    },
+    "input_sha256": "2b4f97e1f4af25079e8003bde48a2d432498f0ea3b2abeee95932741cb22402b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 4 0 0 0",
+    "run": "refbank_LiMgAlO2B2_S2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "6e5c2ab22a1efafdb89de38e70dd055adee29cd81e6232129b367d3f9df76c6a",
+    "wall_s": 25.3005
+  },
+  "REFBANK_MgH2_P42mnm": {
+    "F_Ha": -35.99097988919903,
+    "U_Ha": -35.990979889198975,
+    "composition": {
+      "H": 4,
+      "Mg": 2
+    },
+    "input_sha256": "7103fd98045c7dc394585e7f8e6d8933aade95e05ea535e0d03a3f9cd8e6b363",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 8 0 0 0",
+    "run": "refbank_MgH2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "07c5c23aee1b90a7d97ddea958b9444ca27a40f74676168f5484cbb8f33a35b4",
+    "wall_s": 9.1209
+  },
+  "REFBANK_Na2C2_Immm": {
+    "F_Ha": -113.7563159958629,
+    "U_Ha": -113.75631599586245,
+    "composition": {
+      "C": 2,
+      "Na": 2
+    },
+    "input_sha256": "cd6f12bed10509259cac5c7be87e67a533a71b86a7c04f3b57cb45cf3f451a9e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_Na2C2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "5caea9ef9d7f28ae0d057622d9f8bcdde3d4a9a4982884876f587b97f88cba3e",
+    "wall_s": 15.2369
+  },
+  "REFBANK_Na2CO3_C2m": {
+    "F_Ha": -334.4635990569985,
+    "U_Ha": -334.4635990569985,
+    "composition": {
+      "C": 2,
+      "Na": 4,
+      "O": 6
+    },
+    "input_sha256": "50d2a47bd31b509171a6ac6e168e403f7381605b5889dfd3bf309c72cbcfa4b9",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 4 0 0 0",
+    "run": "refbank_Na2CO3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "71854d61e788a8305abf70bd5d6b835a2ef2653ab7a6b6c358539895dcab85dd",
+    "wall_s": 65.6302
+  },
+  "REFBANK_Na2O2_P6bar2m": {
+    "F_Ha": -411.0691188880806,
+    "U_Ha": -411.0691188746413,
+    "composition": {
+      "Na": 6,
+      "O": 6
+    },
+    "input_sha256": "c5f0b6df64e528e242f65f766dc16efac2ad65d4a19c8cee2c492c9a4bd33c1d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 6 0 0 0",
+    "run": "refbank_Na2O2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "e4290eaac0d80e2c9934aeecabd68525ea4b6de6a372461bece5b70da593ad40",
+    "wall_s": 55.5612
+  },
+  "REFBANK_Na2O_Fm3m": {
+    "F_Ha": -116.2387640047598,
+    "U_Ha": -116.23876400032405,
+    "composition": {
+      "Na": 2,
+      "O": 1
+    },
+    "input_sha256": "61ac1f324dcbb3c125f04387a8d8fbe037a0d6c41bd2b6e952f82a2fe6de12e3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "refbank_Na2O_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "b44968d59a02260e6398daf9c69a0fceb4980e6875cdfcc33ca49c9b8671f2e6",
+    "wall_s": 10.1827
+  },
+  "REFBANK_NaAlO2_Pna21": {
+    "F_Ha": -437.294433326462,
+    "U_Ha": -437.29443332646173,
+    "composition": {
+      "Al": 4,
+      "Na": 4,
+      "O": 8
+    },
+    "input_sha256": "f1599d7a6aa011d9e82ea035b000f827f2422d32cfe62229a94a368e98c1cd90",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 4 5 0 0 0",
+    "run": "refbank_NaAlO2_scf2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "4bd456e542cc877c2f401f5e2baa5f66f2f83f831a7d3eaa14a9fc454cc85166",
+    "wall_s": 75.6839
+  },
+  "REFBANK_NaB3_P4mbm": {
+    "F_Ha": -229.0767972529181,
+    "U_Ha": -229.07679613945464,
+    "composition": {
+      "B": 12,
+      "Na": 4
+    },
+    "input_sha256": "26617ecb44387c99fa89c00df1d1b9365b1cfcc936b93584336afa510d93ed63",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 4 6 0 0 0",
+    "run": "refbank_NaB3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "d65db85eff3407e4494ab372d65cef426bda059c6ae798c597078afa09cc350e",
+    "wall_s": 40.4325
+  },
+  "REFBANK_NaBC7_Amm2": {
+    "F_Ha": -115.4426917927064,
+    "U_Ha": -115.4425976188007,
+    "composition": {
+      "B": 1,
+      "C": 7,
+      "Na": 1
+    },
+    "input_sha256": "7da79a14577bad42572132ef1ee6b42a4073895906d2ca1f764dd14cc394eed4",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_NaBC7_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "ca524d2cbb7cf9dcd1f6c78f49d891c594bb3edc15d5df35e82b748c66cf24a6",
+    "wall_s": 40.4072
+  },
+  "REFBANK_NaBC_P63mmc": {
+    "F_Ha": -120.1857764964881,
+    "U_Ha": -120.18577270134406,
+    "composition": {
+      "B": 2,
+      "C": 2,
+      "Na": 2
+    },
+    "input_sha256": "64cfba32d9180f221bc1bc1352a24c89d287b34194c6f26c75e6d9622889b352",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 3 0 0 0",
+    "run": "refbank_NaBC_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "b3dfee9a672d5cdaf79ea86f20f8d16e476a17eda9b188a257bae4ae7f0d5318",
+    "wall_s": 5.3772
+  },
+  "REFBANK_Na_P63mmc": {
+    "F_Ha": -95.34611426554626,
+    "U_Ha": -95.34563374507013,
+    "composition": {
+      "Na": 2
+    },
+    "input_sha256": "973feca81c466347603280ad83efe0df4ba319c3bb1f0c31d1e51c449eadde51",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 6 0 0 0",
+    "run": "refbank_Na_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "a5a5d90d31bfa52994a6943e6f8153350afa75b99ac96695e09fdf81a56f970f",
+    "wall_s": 20.2596
+  },
+  "REFBANK_NiF2_P42mnm": {
+    "F_Ha": -440.5693804965628,
+    "U_Ha": -440.56937757722784,
+    "composition": {
+      "F": 4,
+      "Ni": 2
+    },
+    "input_sha256": "9ca80c31bc61a4e49f69c639f4ff6ba209161b60d44bb7ab39007d0ccfd166fe",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 8 0 0 0",
+    "run": "refbank_NiF2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "778425d63818bc62897a2234d2c2a6a453b5bf6deb2e93b3d4319627735c766f",
+    "wall_s": 65.6464
+  },
+  "REFBANK_NiO_R3m_AFM": {
+    "F_Ha": -384.8912021980599,
+    "U_Ha": -384.8911850952132,
+    "composition": {
+      "Ni": 2,
+      "O": 2
+    },
+    "input_sha256": "425652a1b53b4886c12abeda8abf7a4ddc37f56e949059af77525aa07d3dde53",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_NiO_afm_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "d2bde2b2cf2f970ec4dc184cad1528cc2072e2a893f2a705f4730828b6c5f049",
+    "wall_s": 35.3977
+  },
+  "REFBANK_Ni_Fm3m": {
+    "F_Ha": -171.6406922761728,
+    "U_Ha": -171.63978196251927,
+    "composition": {
+      "Ni": 1
+    },
+    "input_sha256": "92e6d43cb7c98821ad544f201c105851286ba28149e508ff460a5a9cc57d53ba",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "refbank_Ni_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "4b1d5f72370465f7ab51cc450ec807284e8a2fdf266df189db5cccb8ac01627c",
+    "wall_s": 40.4063
+  },
+  "REFBANK_Sr2CuO3_Immm": {
+    "F_Ha": -239.4360052335594,
+    "U_Ha": -239.43493896586253,
+    "composition": {
+      "Cu": 1,
+      "O": 3,
+      "Sr": 2
+    },
+    "input_sha256": "c69a5ed2083a5c7c1f6a2e9cd8ee492e87e9133bbaf4ebd293d2ccd47dffa96a",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 3 0 0 0",
+    "run": "refbank_Sr2CuO3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "8a4c8c077288d16ffed1d2886cd920423e68286f426323ca9f338dbe577c9fdb",
+    "wall_s": 20.2837
+  },
+  "REFBANK_SrAl2O4_Cc": {
+    "F_Ha": -316.7971169952462,
+    "U_Ha": -316.7971169952457,
+    "composition": {
+      "Al": 4,
+      "O": 8,
+      "Sr": 2
+    },
+    "input_sha256": "c8d3438fdfcb3d7cc16faa11c0013bbdbbacd637e9fb22e95562a19cbc46cf65",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "3 3 2 0 0 0",
+    "run": "refbank_SrAl2O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "22f135a423871e2418e20556b7217ff6f4cc389122b5af49dba923199733e13c",
+    "wall_s": 40.4424
+  },
+  "REFBANK_SrCu2O4_I41a": {
+    "F_Ha": -663.0839719155431,
+    "U_Ha": -663.0838308868805,
+    "composition": {
+      "Cu": 4,
+      "O": 8,
+      "Sr": 2
+    },
+    "input_sha256": "d50bb7468a4d4c4486b4896af401e23325dd7a9cd1ff06c60ce5772684eec30f",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "3 3 3 0 0 0",
+    "run": "refbank_SrCu2O4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "a0271d1d36ce31dc584c1de203702e84e5cdae558d553e1317eb1d5e6f92091c",
+    "wall_s": 70.6382
+  },
+  "REFBANK_SrF2_Fm3m": {
+    "F_Ha": -83.96603594913148,
+    "U_Ha": -83.96603594913148,
+    "composition": {
+      "F": 2,
+      "Sr": 1
+    },
+    "input_sha256": "207777760d9e6222b0cb7bfa189c82ba77807620df81d5feb5a9c4dc445cf8d4",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "refbank_SrF2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "c222978d276ce21b3c21e4ee7a1aac371d610631d403d18dfd208a3e74225c13",
+    "wall_s": 9.6749
+  },
+  "REFBANK_SrLaAlO4_I4mm": {
+    "F_Ha": -367.7897354040185,
+    "U_Ha": -367.78973540401637,
+    "composition": {
+      "Al": 1,
+      "La": 1,
+      "O": 4,
+      "Sr": 1
+    },
+    "input_sha256": "818df1259ec311f780f53b4b3002d1eebc2e11f8a3a16e0a23a232a0d05c35d4",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "refbank_SrLaAlO4_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "586fe8a1c4699d1580869f71889d2167dc24a241b2f54b34c70fdb769c1b5459",
+    "wall_s": 35.3776
+  },
+  "REFBANK_SrNiO2_Cmcm": {
+    "F_Ha": -496.999789796219,
+    "U_Ha": -496.9974479693946,
+    "composition": {
+      "Ni": 2,
+      "O": 4,
+      "Sr": 2
+    },
+    "input_sha256": "caeb36a510d0502a37604a1aa70f7bb6492f71204d4c639c7cc3f6350331d6e0",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 3 0 0 0",
+    "run": "refbank_SrNiO2_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "dc64e5f7df59e2a0d66ea76e13837b50640445ef3ce703562b326dc0cbb1c611",
+    "wall_s": 45.4686
+  },
+  "REFBANK_SrNiO3_Pm3m": {
+    "F_Ha": -269.2730032364735,
+    "U_Ha": -269.2691193596226,
+    "composition": {
+      "Ni": 1,
+      "O": 3,
+      "Sr": 1
+    },
+    "input_sha256": "3d2acfa0d2a30aed0a7dfea19f5fcf7cb23fe829024351c2245e4ee0ed5aaead",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "refbank_SrNiO3_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "29a920b37594535083750fc64ed7c8f3c8c97fa2e7a21277d1f7195281c9e5ce",
+    "wall_s": 8.6052
+  },
+  "REFBANK_SrO_Fm3m": {
+    "F_Ha": -56.03453193338846,
+    "U_Ha": -56.03453193338831,
+    "composition": {
+      "O": 1,
+      "Sr": 1
+    },
+    "input_sha256": "b9d1d417081c38588148301c5783204e2857b3a7b917b6211b27b0d268cc8ff2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "refbank_SrO_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "471fd700666b962b58646092bc06fc5e5bcf85ea5aaa1293b2a7c4a476dec0ed",
+    "wall_s": 8.0428
+  },
+  "REFBANK_Sr_Fm3m": {
+    "F_Ha": -35.07309484993933,
+    "U_Ha": -35.07231593011274,
+    "composition": {
+      "Sr": 1
+    },
+    "input_sha256": "04dd29c630f5e8cba8a3e62b1aaf212395ecfd5b8ee53786186462f7d1c4d0dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 10 0 0 0",
+    "run": "refbank_Sr_scf",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "6381f03b349f7c18d040bf6ea63c2ad4a6af41e387a22640f72656835e2b8281",
+    "wall_s": 15.2281
+  },
+  "THB_AlB2": {
+    "F_Ha": -26.14985798728396,
+    "U_Ha": -26.149668865400706,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "dc2a6597b546a21eff497572c61bbbde3060abd2390f297a877178c0d3481f0c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_AlB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9852bb03f70b277da9ca048b2f152fd0255f5d18c64f049c15a4e9a7478293fd",
+    "wall_s": 4.8257
+  },
+  "THB_B1a": {
+    "F_Ha": -82.5129932957491,
+    "U_Ha": -82.51249243741293,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "input_sha256": "78467becc3508d5d5a56b20044596ad46bd4c6b772989429e52dcd4e10083da0",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "round-383-cand_B1a_Li2AlO2B2_H_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "0b2282fffb7f7d8e4749162a1e8ef1ea9409d4c6283975083af2964e3d19bd55",
+    "wall_s": 20.304
+  },
+  "THB_B1b": {
+    "F_Ha": -82.50029213786843,
+    "U_Ha": -82.49994467481834,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "input_sha256": "987c75d42422669ef8480d56e9b574ad195d267dc24720136b8a7eac305c45fa",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "round-383-cand_B1b_Li2AlO2B2_O3_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e251bc2b4d06a966dd9619e03743b513b3c2a48556d6b3858ef577225b6958c7",
+    "wall_s": 25.3197
+  },
+  "THB_B2O3_P3121": {
+    "F_Ha": -207.3467489803162,
+    "U_Ha": -207.3467489803162,
+    "composition": {
+      "B": 6,
+      "O": 9
+    },
+    "input_sha256": "d12d36e515231798f52f94c6fd1f4ed2671cd7bb034c972f408247d8dfc52eb3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 4 0 0 0",
+    "run": "t387-fal-hull0_B2O3_P3121_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "dc85a3f9e09b59fe262c63d11675f4d62fd41fd6fd8f3ea896bea4b5c23f368e",
+    "wall_s": 131.1873
+  },
+  "THB_B6O_R3bm": {
+    "F_Ha": -80.24774356897159,
+    "U_Ha": -80.24774356755076,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "da5e9039eee2d46fd8549b44bf701599adccb9429742252e6cf91a0c8ec543dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t387-fal-hull0_B6O_R3bm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "5cb9ad186b9b923a2e21f2024370a50c0a35c52fbfae37115ece197a4667e442",
+    "wall_s": 176.5453
+  },
+  "THB_H2_gas": {
+    "F_Ha": -1.16661057562517,
+    "U_Ha": -1.16661057562517,
+    "composition": {
+      "H": 2
+    },
+    "input_sha256": "b0018fcd0a9803574c8a52d45aeec5c81fa4cb5d8413c4f131d27c3b2662100d",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "t421_V1_H2_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "aa9f6a4a45a025bfb5236f2cb764f33e8b610495e604246dea8962ccdecdff74",
+    "wall_s": 3.752
+  },
+  "THB_Li": {
+    "F_Ha": -21.70881096494645,
+    "U_Ha": -21.708070898126056,
+    "composition": {
+      "Li": 3
+    },
+    "input_sha256": "31587a68a74e07e8a6bcdea0025da1d6e3126397e736d9e7cf461a7c383ea05c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "round-383-ref_Li_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "7ff9656493360c044b462ced554f2ad9453d479df8de2143e18dd6462fe796b9",
+    "wall_s": 126.1597
+  },
+  "THB_Li2AlBO4": {
+    "F_Ha": -121.2066720203751,
+    "U_Ha": -121.2066720203751,
+    "composition": {
+      "Al": 1,
+      "B": 1,
+      "Li": 2,
+      "O": 4
+    },
+    "input_sha256": "2aa848e653687b363f4bfed7220593d80ca26890c3b9fe10b10f6475998e1e78",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_Li2AlBO4_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "d4a958c52cef07bdb0ccc92ec18e41fc552870811fe327c9bbb374c5b4d50c81",
+    "wall_s": 45.4705
+  },
+  "THB_Li2Al_Cmcm": {
+    "F_Ha": -68.48497126108006,
+    "U_Ha": -68.48424397563362,
+    "composition": {
+      "Al": 2,
+      "Li": 4
+    },
+    "input_sha256": "5ecf6c8cce034515fc625a3f11d46d074db79655664ed588af2fe114353047a5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 6 0 0 0",
+    "run": "t387-fal-hull0_Li2Al_Cmcm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "ebb38ca62ae3c61a15f836ff0842a835cb38f42ec2505cf7f83b2784fd31a881",
+    "wall_s": 151.3166
+  },
+  "THB_Li2O": {
+    "F_Ha": -35.43693802044296,
+    "U_Ha": -35.43693802044296,
+    "composition": {
+      "Li": 2,
+      "O": 1
+    },
+    "input_sha256": "a1e0eab894c96cb394096151827e07b2e21b339fa42e78d014748660f7c3c4a9",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "round-383-ref_Li2O_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "acb3ddbddca27a3ee56b982d398b6c8af52c08d7926d2d3f27b3f7b7784d2678",
+    "wall_s": 4.2943
+  },
+  "THB_Li3BO3_replacement": {
+    "F_Ha": -351.0913216086902,
+    "U_Ha": -351.09132160868865,
+    "composition": {
+      "B": 4,
+      "Li": 12,
+      "O": 12
+    },
+    "input_sha256": "8626144c5f1bc0a90a5bf06ee3a84d617eedba289833ed0f1c8356d333db081e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "4 9 4 0 0 0",
+    "run": "t388-v11-Li3BO3_P21c_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "cb95d8e9bdbdad691eb64ed68a11895c290c01bf5823285e240a497519e1d1dd",
+    "wall_s": 247.1623
+  },
+  "THB_Li5AlO4_Pmmn": {
+    "F_Ha": -279.5851177889058,
+    "U_Ha": -279.5851177889049,
+    "composition": {
+      "Al": 2,
+      "Li": 10,
+      "O": 8
+    },
+    "input_sha256": "b4d02d863ff60e663e2f8de2cb081206a94afddf4cf7edde0d07358bc1759b80",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 5 5 0 0 0",
+    "run": "t387-fal-hull0_Li5AlO4_Pmmn_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "2752b416ec47b296ad5843a2e2e2d11c2961c54a7c57595884966b20753ea3a5",
+    "wall_s": 534.4065
+  },
+  "THB_LiAlO2_a": {
+    "F_Ha": -68.90805919054205,
+    "U_Ha": -68.90805919054196,
+    "composition": {
+      "Al": 1,
+      "Li": 1,
+      "O": 2
+    },
+    "input_sha256": "b5c3d5774ed64e2972abecd37f4b6dbe0d762761f6e4c6c5a71beb5df5757208",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "round-383-ref_LiAlO2_a_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "4c9abf4c088669cdb9d45ef5f3f87930133b925c406e68c0f3f03dc95593310e",
+    "wall_s": 15.2235
+  },
+  "THB_LiAl_Fd3m": {
+    "F_Ha": -54.00196013859065,
+    "U_Ha": -54.00145147378625,
+    "composition": {
+      "Al": 2,
+      "Li": 2
+    },
+    "input_sha256": "187cb2ab4745bb1324838d4bc2860bcdfdb97de487773534f7354605309c9398",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "t387-fal-hull0_LiAl_Fd3m_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "61ade64a01efd2e72d272138cf814d473de98c1d772c70e5428d7d43e41f5f3a",
+    "wall_s": 20.2994
+  },
+  "THB_LiB": {
+    "F_Ha": -20.89192267265527,
+    "U_Ha": -20.891555817677094,
+    "composition": {
+      "B": 2,
+      "Li": 2
+    },
+    "input_sha256": "51c7147fabaa98a0b9ecb725f59bf269be7cd228c799248b359ef41882982511",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 6 0 0 0",
+    "run": "round-383-ref_LiB_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "0b5c30c1e0e074eabd01c99205ce8d7eed23d79aa948cba75f04b25594f4fda0",
+    "wall_s": 4.8198
+  },
+  "THB_LiB3_P4mbm": {
+    "F_Ha": -67.44900158448944,
+    "U_Ha": -67.44888918073728,
+    "composition": {
+      "B": 12,
+      "Li": 4
+    },
+    "input_sha256": "fe6a5224924a95745b62084a2f9564f7c0b20dedb4252d7cc9d4a7e1431ae00b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 7 0 0 0",
+    "run": "t387-fal-hull0_LiB3_P4mbm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "d0fc28247d9584519d5ed9116f353f11a1a29dafd20712a8c05fa8a4487e79d1",
+    "wall_s": 80.7815
+  },
+  "THB_LiBO2_I42d": {
+    "F_Ha": -104.6129716367221,
+    "U_Ha": -104.6129716367221,
+    "composition": {
+      "B": 2,
+      "Li": 2,
+      "O": 4
+    },
+    "input_sha256": "d42b66b49302ce9a78f90e87597ffba5b39df82630a99131ea80741a8f47e71b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "t387-fal-hull0_LiBO2_I42d_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "1a262be013a50ed6f371b2f0d389271d528345995d9b90115aff7e3ac2b0e08a",
+    "wall_s": 55.5725
+  },
+  "THB_LiBO2_P21c": {
+    "F_Ha": -209.232052085606,
+    "U_Ha": -209.232052085606,
+    "composition": {
+      "B": 4,
+      "Li": 4,
+      "O": 8
+    },
+    "input_sha256": "e07a0497184ec5213cc68d94a6c90f13961339849ca16d3414318206dca3fff6",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 5 5 0 0 0",
+    "run": "t387-fal-hull0_LiBO2_P21c_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "df0e84ef16380f7628104c2c71d2274a1b62654c4ee26042f2edd4c188fe8f34",
+    "wall_s": 524.2992
+  },
+  "THB_LiH": {
+    "F_Ha": -7.849888505450826,
+    "U_Ha": -7.849888505449623,
+    "composition": {
+      "H": 1,
+      "Li": 1
+    },
+    "input_sha256": "9f12a20c323c801aa939b0d7dafd22dd600092eaab26e00c0972905b42e215ce",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "10 10 4 0 0 0",
+    "run": "t390-ref_LiH_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "7a3d10caaad09bf5d6db8b52b140711a5cbb46bd94784334d9b1fd320d2494c5",
+    "wall_s": 2.1565
+  },
+  "THB_LiOH": {
+    "F_Ha": -57.50540093785544,
+    "U_Ha": -57.50540093785533,
+    "composition": {
+      "H": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "input_sha256": "59993c6c3c87e800890c29c83127270403f555a933484377159b0907a8ab5545",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "t423_A2_LiOH_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "76b48f639aee7301c27f7afed2f0fc5ccedcd7729d9e57b0d43debd5fb41e6e8",
+    "wall_s": 25.3191
+  },
+  "THB_O2_gas": {
+    "F_Ha": -41.52301512227098,
+    "U_Ha": -41.52301511477111,
+    "composition": {
+      "O": 2
+    },
+    "input_sha256": "38979945fc5b20485dcd89bece2d51060c37082b54e3b6ea3a839e0458ecd3ca",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "t387-fal-ref_O2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "49a1ece53be41c92882a94cf8276257daaf0f4119b231b5146501d14a260365f",
+    "wall_s": 80.7562
+  },
+  "THB_O3_8": {
+    "F_Ha": -82.52389941336375,
+    "U_Ha": -82.52310226766336,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "input_sha256": "c62cdeb8a44242ab6ed0a3efcb0c473528b04c66cb70f3f536d9fd7d1fce648c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t386-t1-Li2AlO2B2_O3_cold8",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "ca44832dda3dd6cf519e7bf2dd5e62affc47d1b1924b679ebc0c541f4bf4d3dd",
+    "wall_s": 95.9155
+  },
+  "THB_S2": {
+    "F_Ha": -82.52037368040635,
+    "U_Ha": -82.51978351118086,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "Li": 2,
+      "O": 2
+    },
+    "input_sha256": "ed685517e405ead8f4dca6f712b99f119ecf45ce98ef7ad5a18b22eef37dcc33",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 4 0 0 0",
+    "run": "t386-s2-Li2AlO2B2_S2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "9a0c6ec5d6142469faccf8c684b90e7a8fdd67524c3734eb6db05ad38660d6ec",
+    "wall_s": 25.3336
+  },
+  "THB_S2_CDW": {
+    "F_Ha": -165.0410905158304,
+    "U_Ha": -165.04023626614688,
+    "composition": {
+      "Al": 2,
+      "B": 4,
+      "Li": 4,
+      "O": 4
+    },
+    "input_sha256": "ea60be5a8d2df1b6b677eaca8a969929491fff1cfbab3bffb234314626640b31",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 12 4 0 0 0",
+    "run": "t387-w3b-li2_cdw_211_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "416f842bf1116b51d666c482c23e5430f4da80ad1cf98ac729aa99a277c8a269",
+    "wall_s": 584.5682
+  },
+  "THB_S2_ordered": {
+    "F_Ha": -165.0407473611589,
+    "U_Ha": -165.0395670193551,
+    "composition": {
+      "Al": 2,
+      "B": 4,
+      "Li": 4,
+      "O": 4
+    },
+    "input_sha256": "8f7e68cbe42595a4f8bab782fcd9eea6cc003d25e882ea897282b67fe319c4d4",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 12 4 0 0 0",
+    "run": "t387-w3b-li2_ord_211",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "ccedf4b53a6323aef2d62ab38e4b76c48b8285f89b354dbc1e1aa55525f7f93f",
+    "wall_s": 80.7769
+  },
+  "THB_T413_P2": {
+    "F_Ha": -47.01094371592622,
+    "U_Ha": -47.01043027462879,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "O": 1
+    },
+    "input_sha256": "967f68c88052d76f72367667558c25ed194ca4c4f2d1ade5ba21ce7cf6c3fea5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t413_P2_Al_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "42b0c42a2edb19af65bf725bf93a14adca34b1023bc602cac3d499a077641c04",
+    "wall_s": 25.3031
+  },
+  "THB_al": {
+    "F_Ha": -19.7516772323428,
+    "U_Ha": -19.75150094940942,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "dd583d991ff96d02d7f076bcac37a45fff233643e656d9979d328da9cdd769be",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "16 16 16 0 0 0",
+    "run": "round-381-phase_al_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "8356be7c4b073d6ae74eca063d321ea9d1ec2e44102409605c03e77ab2465cf0",
+    "wall_s": 2.6788
+  },
+  "THB_alphaB12": {
+    "F_Ha": -38.36232080938447,
+    "U_Ha": -38.362320765142144,
+    "composition": {
+      "B": 12
+    },
+    "input_sha256": "02cc921a45cf17bf7587f5a092a7078eb621c35747a0d352a9d72b293edd4b1c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_alphaB12_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e0aba9b928abd7265086992fb86f736a45ab71c3d74bbbbf03a435c4827c16d1",
+    "wall_s": 35.4059
+  },
+  "THB_alternate_AlB2": {
+    "F_Ha": -26.15016813713237,
+    "U_Ha": -26.14999270092611,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "bc3fb771d96539bd73f1aa4930024db4181b325c751a3d1962a5eef2fe234d8d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t387-fal-hp_AlB2_P6mmm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "aeda08a42a4932180d0d5a78daa8da02599b35c55f2ae671e285b12d0f7331e3",
+    "wall_s": 7.4988
+  },
+  "THB_alternate_B6O_R3bm": {
+    "F_Ha": -80.24774609771056,
+    "U_Ha": -80.24774609753135,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "d84b57d716d0c7b252ea0c3a364ab586006cb6c8ec253c7d3f0978df71c779ba",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_B6O_R3bm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "95a7b2a188c7c59d6412bbc5d6664f4a00f27101836dc86a99cc406ab6ef3b3d",
+    "wall_s": 105.9965
+  },
+  "THB_alternate_LiAlO2_a": {
+    "F_Ha": -68.907949707034,
+    "U_Ha": -68.907949707034,
+    "composition": {
+      "Al": 1,
+      "Li": 1,
+      "O": 2
+    },
+    "input_sha256": "db9145ee8b0a49973cf9bee2fccf6542ed030d7c1d4c9b9cd3dbac85c2d02047",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_alpha_LiAlO2_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "3faece9f31a326519c962cf5198d21cafebdc98061a5d0d417438904b3586e1b",
+    "wall_s": 50.5342
+  },
+  "THB_alternate_LiB": {
+    "F_Ha": -20.89163464729545,
+    "U_Ha": -20.89125076012194,
+    "composition": {
+      "B": 2,
+      "Li": 2
+    },
+    "input_sha256": "5876a09df1ed3e392946c65d44dd083a2bd0d97a9e5fd312f4134e1cd9d8609e",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 8 0 0 0",
+    "run": "t387-fal-hp_LiB_P63mmc_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "6314ad8a5ce323c2f2c20b5871e64fec338467a2ab0c8843b32112075b6506da",
+    "wall_s": 15.2372
+  },
+  "THB_alternate_al": {
+    "F_Ha": -19.75045410541652,
+    "U_Ha": -19.750131519242082,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "9d357dcdb6c63825d6e3fcf26f46f18515f14776cc7a094f647e7cf5fde26bdf",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 9 0 0 0",
+    "run": "t387-fal-hp_Al_fcc_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "acafbad4678fa6d7c258d29e6989dd2bd8028a289aa9d24350cf280537c3d5db",
+    "wall_s": 2.6878
+  },
+  "THB_alternate_corundum": {
+    "F_Ha": -204.670673444794,
+    "U_Ha": -204.670673444794,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "1228d6210e03307537758c6ef781ec2b4ddc41aaddd4d07d84b9069ff8b2ffd2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_Al2O3_corundum_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "88cbf45ea3478f887f3e369833cd23a2dc26c243fb54f0c43bb8ef442c5b1089",
+    "wall_s": 55.5578
+  },
+  "THB_corundum": {
+    "F_Ha": -204.6706779281989,
+    "U_Ha": -204.6706779281989,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "f0f59512cc53d9c717b27df15562f2c68cc5517cfb8642bba02a1ba993682c84",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_corundum_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "787a3d25e281bf46b6bcf78ae1c3c95a73461b323ae9185827c3a6b9ce986ed0",
+    "wall_s": 35.3747
+  },
+  "THB_gamma_LiAlO2_P41212": {
+    "F_Ha": -275.6407555629901,
+    "U_Ha": -275.6407555629901,
+    "composition": {
+      "Al": 4,
+      "Li": 4,
+      "O": 8
+    },
+    "input_sha256": "2fce0ac0a0834a019b20b4d4bce82e9210db57cad85df1c31a6ca7bb33d4867b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 5 0 0 0",
+    "run": "t387-fal-hull0_gamma_LiAlO2_P41212_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "1d85452099cf5a25d45cba48beeec47c9c80843ecbd32db770f29b057e6cdb13",
+    "wall_s": 272.2861
+  },
+  "TRH_diborane_gas": {
+    "F_Ha": -9.903344988820995,
+    "U_Ha": -9.903344988820992,
+    "composition": {
+      "B": 2,
+      "H": 6
+    },
+    "input_sha256": "fab574c81c67ee901d648c8ffefc41ba022cdc8cbe3bdb0abd6f155ece7d201f",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "r971_dib11_11",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "8655eb65d828ccf6f5acb88ac197429523875fbaa58b5a7a00fab38f39414d35",
+    "wall_s": 20.3434
+  },
+  "VNB_AlB2": {
+    "F_Ha": -26.14985798728396,
+    "U_Ha": -26.149668865400706,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "dc2a6597b546a21eff497572c61bbbde3060abd2390f297a877178c0d3481f0c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 8 0 0 0",
+    "run": "round-383-ref_AlB2_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "9852bb03f70b277da9ca048b2f152fd0255f5d18c64f049c15a4e9a7478293fd",
+    "wall_s": 4.8257
+  },
+  "VNB_AlN": {
+    "F_Ha": -59.89746499194586,
+    "U_Ha": -59.897464991945846,
+    "composition": {
+      "Al": 2,
+      "N": 2
+    },
+    "input_sha256": "133b0d58da1fa5aa625f7c7ef7d4e9eab860f37f0e4ce894459bc98284f1d029",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 4 0 0 0",
+    "run": "round-381-phase_aln_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "918c78463372e57193ba13fa33623e6ab9f68ab87b632a11cd44707a4cfa202f",
+    "wall_s": 4.8169
+  },
+  "VNB_B2O3_P3121": {
+    "F_Ha": -207.3467489803162,
+    "U_Ha": -207.3467489803162,
+    "composition": {
+      "B": 6,
+      "O": 9
+    },
+    "input_sha256": "d12d36e515231798f52f94c6fd1f4ed2671cd7bb034c972f408247d8dfc52eb3",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 4 0 0 0",
+    "run": "t387-fal-hull0_B2O3_P3121_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "dc85a3f9e09b59fe262c63d11675f4d62fd41fd6fd8f3ea896bea4b5c23f368e",
+    "wall_s": 131.1873
+  },
+  "VNB_B6O_R3bm": {
+    "F_Ha": -80.24774356897159,
+    "U_Ha": -80.24774356755076,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "da5e9039eee2d46fd8549b44bf701599adccb9429742252e6cf91a0c8ec543dd",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "t387-fal-hull0_B6O_R3bm_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "5cb9ad186b9b923a2e21f2024370a50c0a35c52fbfae37115ece197a4667e442",
+    "wall_s": 176.5453
+  },
+  "VNB_BN": {
+    "F_Ha": -13.3807410621355,
+    "U_Ha": -13.3807410621355,
+    "composition": {
+      "B": 1,
+      "N": 1
+    },
+    "input_sha256": "0bcb9dcd0171f36b114749fb1fb9a5f215113aaadec2b74ecfa7ac3e2a0f19c6",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t405_ref_BN_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "e20820b0013cc8d802fb701b325240082f68672b4936774d10a24dedbaccd342",
+    "wall_s": 2.6703
+  },
+  "VNB_N2_gas": {
+    "F_Ha": -20.19219551428815,
+    "U_Ha": -20.19219551428815,
+    "composition": {
+      "N": 2
+    },
+    "input_sha256": "a0ae6a0068a44c0a0d78db5cd40259448b930ba351e4ec90b261c92ae76a3200",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "",
+    "run": "r963_N2_check_13",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "25e4f15905271c397335b1b47b847bd0e0883e7ae133b31a2dd1082369eac526",
+    "wall_s": 50.4543
+  },
+  "VNB_O2_gas": {
+    "F_Ha": -41.52301512227098,
+    "U_Ha": -41.52301511477111,
+    "composition": {
+      "O": 2
+    },
+    "input_sha256": "38979945fc5b20485dcd89bece2d51060c37082b54e3b6ea3a839e0458ecd3ca",
+    "is_gas": true,
+    "mechanically_relaxed": false,
+    "mesh": "1 1 1 0 0 0",
+    "run": "t387-fal-ref_O2",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "49a1ece53be41c92882a94cf8276257daaf0f4119b231b5146501d14a260365f",
+    "wall_s": 80.7562
+  },
+  "VNB_T413_P2": {
+    "F_Ha": -47.01094371592622,
+    "U_Ha": -47.01043027462879,
+    "composition": {
+      "Al": 1,
+      "B": 2,
+      "O": 1
+    },
+    "input_sha256": "967f68c88052d76f72367667558c25ed194ca4c4f2d1ade5ba21ce7cf6c3fea5",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "t413_P2_Al_fd",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "42b0c42a2edb19af65bf725bf93a14adca34b1023bc602cac3d499a077641c04",
+    "wall_s": 25.3031
+  },
+  "VNB_al": {
+    "F_Ha": -19.7516772323428,
+    "U_Ha": -19.75150094940942,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "dd583d991ff96d02d7f076bcac37a45fff233643e656d9979d328da9cdd769be",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "16 16 16 0 0 0",
+    "run": "round-381-phase_al_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "8356be7c4b073d6ae74eca063d321ea9d1ec2e44102409605c03e77ab2465cf0",
+    "wall_s": 2.6788
+  },
+  "VNB_alphaB12": {
+    "F_Ha": -38.36232080938447,
+    "U_Ha": -38.362320765142144,
+    "composition": {
+      "B": 12
+    },
+    "input_sha256": "02cc921a45cf17bf7587f5a092a7078eb621c35747a0d352a9d72b293edd4b1c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_alphaB12_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e0aba9b928abd7265086992fb86f736a45ab71c3d74bbbbf03a435c4827c16d1",
+    "wall_s": 35.4059
+  },
+  "VNB_alternate_AlB2": {
+    "F_Ha": -26.15016813713237,
+    "U_Ha": -26.14999270092611,
+    "composition": {
+      "Al": 1,
+      "B": 2
+    },
+    "input_sha256": "bc3fb771d96539bd73f1aa4930024db4181b325c751a3d1962a5eef2fe234d8d",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "8 8 8 0 0 0",
+    "run": "t387-fal-hp_AlB2_P6mmm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "aeda08a42a4932180d0d5a78daa8da02599b35c55f2ae671e285b12d0f7331e3",
+    "wall_s": 7.4988
+  },
+  "VNB_alternate_B6O_R3bm": {
+    "F_Ha": -80.24774609771056,
+    "U_Ha": -80.24774609753135,
+    "composition": {
+      "B": 12,
+      "O": 2
+    },
+    "input_sha256": "d84b57d716d0c7b252ea0c3a364ab586006cb6c8ec253c7d3f0978df71c779ba",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_B6O_R3bm_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "95a7b2a188c7c59d6412bbc5d6664f4a00f27101836dc86a99cc406ab6ef3b3d",
+    "wall_s": 105.9965
+  },
+  "VNB_alternate_al": {
+    "F_Ha": -19.75045410541652,
+    "U_Ha": -19.750131519242082,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "9d357dcdb6c63825d6e3fcf26f46f18515f14776cc7a094f647e7cf5fde26bdf",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 9 0 0 0",
+    "run": "t387-fal-hp_Al_fcc_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "acafbad4678fa6d7c258d29e6989dd2bd8028a289aa9d24350cf280537c3d5db",
+    "wall_s": 2.6878
+  },
+  "VNB_alternate_corundum": {
+    "F_Ha": -204.670673444794,
+    "U_Ha": -204.670673444794,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "1228d6210e03307537758c6ef781ec2b4ddc41aaddd4d07d84b9069ff8b2ffd2",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "5 5 5 0 0 0",
+    "run": "t387-fal-hp_Al2O3_corundum_P0_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "88cbf45ea3478f887f3e369833cd23a2dc26c243fb54f0c43bb8ef442c5b1089",
+    "wall_s": 55.5578
+  },
+  "VNB_cBN_fine": {
+    "F_Ha": -13.38074965808741,
+    "U_Ha": -13.38074965808741,
+    "composition": {
+      "B": 1,
+      "N": 1
+    },
+    "input_sha256": "72affd81469a61b8c680e88c1cc2e9f7791aa81dd4289aaf99f93976e76a7c42",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 12 0 0 0",
+    "run": "r964_cBN_fine",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "d12411a884bccc4ee16ccaed262b32f8db7d9810cac05f4819ac0a55a278c7af",
+    "wall_s": 3.7536
+  },
+  "VNB_corundum": {
+    "F_Ha": -204.6706779281989,
+    "U_Ha": -204.6706779281989,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "f0f59512cc53d9c717b27df15562f2c68cc5517cfb8642bba02a1ba993682c84",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_corundum_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "787a3d25e281bf46b6bcf78ae1c3c95a73461b323ae9185827c3a6b9ce986ed0",
+    "wall_s": 35.3747
+  },
+  "VNB_hBN_fine": {
+    "F_Ha": -26.77341584905736,
+    "U_Ha": -26.773415849057347,
+    "composition": {
+      "B": 2,
+      "N": 2
+    },
+    "input_sha256": "32d32724579c2962f946f174898a9321500795eb567acb458b7b0ff2e2521f96",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "9 9 6 0 0 0",
+    "run": "r964_hBN_fine",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "7163ab74db5043647ff4564aed4f90dab30e9f01a632a34405acd3643ec1c465",
+    "wall_s": 15.1834
+  },
+  "VNB_wBN_dense": {
+    "F_Ha": -26.75894557616457,
+    "U_Ha": -26.75894557616456,
+    "composition": {
+      "B": 2,
+      "N": 2
+    },
+    "input_sha256": "8ae4d55e2fb928508d30cbba341de67f5105ed6c979f032ac19d023d0d00f7b7",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "12 12 10 0 0 0",
+    "run": "r964_wBN_dense",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005"
+    ],
+    "stdout_sha256": "d138ae82561bb1e69d09ccb0973842f3bcb8962fd4f4063dec9d3b87efce9e9f",
+    "wall_s": 15.1948
+  },
+  "al": {
+    "F_Ha": -19.7516772323428,
+    "U_Ha": -19.75150094940942,
+    "composition": {
+      "Al": 1
+    },
+    "input_sha256": "dd583d991ff96d02d7f076bcac37a45fff233643e656d9979d328da9cdd769be",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "16 16 16 0 0 0",
+    "run": "round-381-phase_al_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "8356be7c4b073d6ae74eca063d321ea9d1ec2e44102409605c03e77ab2465cf0",
+    "wall_s": 2.6788
+  },
+  "alphaB12": {
+    "F_Ha": -38.36232080938447,
+    "U_Ha": -38.362320765142144,
+    "composition": {
+      "B": 12
+    },
+    "input_sha256": "02cc921a45cf17bf7587f5a092a7078eb621c35747a0d352a9d72b293edd4b1c",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 6 0 0 0",
+    "run": "round-383-ref_alphaB12_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "e0aba9b928abd7265086992fb86f736a45ab71c3d74bbbbf03a435c4827c16d1",
+    "wall_s": 35.4059
+  },
+  "corundum": {
+    "F_Ha": -204.6706779281989,
+    "U_Ha": -204.6706779281989,
+    "composition": {
+      "Al": 4,
+      "O": 6
+    },
+    "input_sha256": "f0f59512cc53d9c717b27df15562f2c68cc5517cfb8642bba02a1ba993682c84",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "7 7 7 0 0 0",
+    "run": "round-381-phase_corundum_cold",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.005d0"
+    ],
+    "stdout_sha256": "787a3d25e281bf46b6bcf78ae1c3c95a73461b323ae9185827c3a6b9ce986ed0",
+    "wall_s": 35.3747
+  },
+  "gamma_LiAlO2_P41212": {
+    "F_Ha": -275.6407555629901,
+    "U_Ha": -275.6407555629901,
+    "composition": {
+      "Al": 4,
+      "Li": 4,
+      "O": 8
+    },
+    "input_sha256": "2fce0ac0a0834a019b20b4d4bce82e9210db57cad85df1c31a6ca7bb33d4867b",
+    "is_gas": false,
+    "mechanically_relaxed": true,
+    "mesh": "6 6 5 0 0 0",
+    "run": "t387-fal-hull0_gamma_LiAlO2_P41212_vc",
+    "settings": [
+      "ecutwfc=60",
+      "ecutrho=480",
+      "occupations='smearing'",
+      "smearing='fd'",
+      "degauss=0.0050d0"
+    ],
+    "stdout_sha256": "1d85452099cf5a25d45cba48beeec47c9c80843ecbd32db770f29b057e6cdb13",
+    "wall_s": 272.2861
+  }
+}

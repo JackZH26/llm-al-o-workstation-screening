@@ -1,0 +1,26 @@
+{
+  "earlier_n": 39,
+  "earliest_stop": {
+    "coordination": 11,
+    "restricted_products": 2
+  },
+  "labels": 15,
+  "late_first_stops": {
+    "COD": 1,
+    "budget": 28,
+    "coordination": 2,
+    "cost_review": 6,
+    "gate0_clock": 3,
+    "novelty": 42,
+    "products": 7
+  },
+  "late_fit": 0,
+  "late_n": 89,
+  "launched": 13,
+  "legacy_count": 37,
+  "median_gamma": 16.611,
+  "median_one": 5.052972980442831,
+  "n_plans": 113,
+  "offsets_over_04": 14,
+  "one_max": 7.99434212946431
+}

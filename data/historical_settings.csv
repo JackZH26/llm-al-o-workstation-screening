@@ -1,0 +1,5 @@
+system,job,base,dense,coarse_k,dense_k,mode,ecutwfc_Ry,ecutrho_Ry
+S2_PBE,t387-q332-LiMgAlO2B2_S2_ph_q332,t387-q332-LiMgAlO2B2_S2_scf_coarse,t387-q332-LiMgAlO2B2_S2_scf_dense,9 9 4 0 0 0,18 18 8 0 0 0,interpolated,60.0,480.0
+S2_PBEsol,t387-pbesol-LiMgAlO2B2_S2_ph_q331,t387-pbesol-LiMgAlO2B2_S2_scf_coarse,t387-pbesol-LiMgAlO2B2_S2_scf_dense,9 9 3 0 0 0,18 18 6 0 0 0,interpolated,84.0,336.0
+O3_PBEsol,t389-w4a-O3_ps704_epc_dense12,t389-w4a-O3_ps704_q331_scf6,t389-w4a-O3_ps704_dense12_scf,6 6 2 0 0 0,12 12 4 0 0 0,simple,88.0,704.0
+BC_PBE,t391-C1_3_Li3Al2O4B2C2_R3barM_bz_q331,t391-C1_3_Li3Al2O4B2C2_R3barM_bz_coarse,t391-C1_3_Li3Al2O4B2C2_R3barM_bz_dense,6 6 2 0 0 0,12 12 4 0 0 0,simple,60.0,480.0

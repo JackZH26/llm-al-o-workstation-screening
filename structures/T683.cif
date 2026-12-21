@@ -1,0 +1,40 @@
+data_image0
+_chemical_formula_structural       AlF2OFLaSrNi2O5Sr
+_chemical_formula_sum              "Al1 F3 O6 La1 Sr2 Ni2"
+_cell_length_a       3.7904571243605094
+_cell_length_b       3.7904571243605094
+_cell_length_c       13.300529634288027
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.006430865739472382  1.0000
+  F   F1        1.0  0.5000000000000014  0.0  0.9912090484548693  1.0000
+  F   F2        1.0  0.0  0.5000000000000014  0.9912090484548693  1.0000
+  O   O1        1.0  0.0  0.0  0.1389645902221892  1.0000
+  F   F3        1.0  0.0  0.0  0.8681546618064823  1.0000
+  La  La1       1.0  0.5000000000000014  0.5000000000000014  0.2107342200913571  1.0000
+  Sr  Sr1       1.0  0.5000000000000014  0.5000000000000014  0.7868722243267993  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.3498081905597065  1.0000
+  Ni  Ni2       1.0  0.0  0.0  0.6467154166423236  1.0000
+  O   O2        1.0  0.5000000000000014  0.0  0.3225905155657905  1.0000
+  O   O3        1.0  0.0  0.5000000000000014  0.3225905155657905  1.0000
+  O   O4        1.0  0.5000000000000014  0.0  0.6712723925869821  1.0000
+  O   O5        1.0  0.0  0.5000000000000014  0.6712723925869821  1.0000
+  O   O6        1.0  0.0  0.0  0.4975499448205283  1.0000
+  Sr  Sr2       1.0  0.5000000000000014  0.5000000000000014  0.5122292783609804  1.0000

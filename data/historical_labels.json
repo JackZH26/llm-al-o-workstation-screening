@@ -1,0 +1,32 @@
+{
+  "DC-001": {
+    "formula": "LiMgAlO2B2",
+    "historical_Tc_K": [
+      41.1,
+      55.9
+    ],
+    "recorded_excess": 134.13,
+    "space_group": "P3m1 (#156)",
+    "verification_grade": "V3-CrossChecked"
+  },
+  "DC-002": {
+    "formula": "NaMgAlO2B2",
+    "historical_Tc_K": [
+      32.0,
+      46.0
+    ],
+    "recorded_excess": 180.27,
+    "space_group": "R3m (#160)",
+    "verification_grade": "V3-CrossChecked"
+  },
+  "DC-003": {
+    "formula": "Li3Al2O4B2C2",
+    "historical_Tc_K": [
+      62.29,
+      65.84
+    ],
+    "recorded_excess": 139.06,
+    "space_group": "R-3m (166)",
+    "verification_grade": "V2-FullBZ-Matsubara"
+  }
+}

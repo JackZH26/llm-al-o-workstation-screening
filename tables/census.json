@@ -1,0 +1,73 @@
+{
+  "A": 39,
+  "B": 3,
+  "F120": 17,
+  "F120_end": 16,
+  "U120": 16,
+  "U120_end": 15,
+  "accepted": 477,
+  "appearances": 317,
+  "attempts": 705,
+  "changed_F": 6,
+  "count": 67,
+  "elements": 15,
+  "hours": 54.75970730555556,
+  "hours_A_pass": 48.487146888888894,
+  "initial_above300": 40,
+  "max_lead_s": 7060.242053,
+  "median_min": 30.995443333333334,
+  "min_lead_s": 25.092896,
+  "n_exact": {
+    "5": 1,
+    "11": 2,
+    "12": 8,
+    "13": 15,
+    "14": 14,
+    "15": 22,
+    "16": 5
+  },
+  "n_reduced": 55,
+  "paired": 35,
+  "paired_both_median": -1.05141618986897,
+  "paired_compliant": 3,
+  "paired_matching": 35,
+  "paired_median": -1.3101585371862343,
+  "paired_negative": 35,
+  "paired_range": [
+    -2.2868727403991262,
+    -0.7426525183226507
+  ],
+  "ref_count": 41,
+  "ref_used": [
+    [
+      "THB_gamma_LiAlO2_P41212",
+      44
+    ],
+    [
+      "REFBANK_LiBC_P63mmc",
+      41
+    ],
+    [
+      "REFBANK_LiB6C_Amm2",
+      28
+    ],
+    [
+      "CSE_graphite",
+      16
+    ],
+    [
+      "THB_LiH",
+      16
+    ]
+  ],
+  "residual_A": 21,
+  "residual_B": 1,
+  "sets": 17,
+  "shared_mechanical_F120": 11,
+  "shared_mechanical_FD": 20,
+  "shared_mechanical_both_end120": 10,
+  "timed_cards": 67,
+  "timer_B_above900": 30,
+  "timer_B_nonmissing": 38,
+  "timer_above300": 60
+}

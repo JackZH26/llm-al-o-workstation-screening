@@ -1,0 +1,20 @@
+Copyright (c) 2026 Jian Zhou, JZ Institute of Science.
+
+The contents of this repository are licensed by file type.
+
+The source code in code/ and the dependency specification requirements.txt
+are distributed under the MIT License. See LICENSES/MIT.txt.
+
+The original numerical data, derived tables, computational structures,
+figures and documentation in this release are distributed under the Creative
+Commons Attribution 4.0 International license (CC BY 4.0).
+See LICENSES/CC-BY-4.0.txt and https://creativecommons.org/licenses/by/4.0/.
+
+When reusing data or figures, please credit Jian Zhou, identify this
+collection and the version used, link to the license and identify changes.
+Keep the MIT copyright and permission notice with copies of the software.
+
+No rights are granted in third-party works, names, trademarks or software
+beyond those provided by their respective licenses. External simulation
+programs, pseudopotential files and unpublished article texts are not part
+of this distribution.

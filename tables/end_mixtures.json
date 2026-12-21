@@ -1,0 +1,1022 @@
+{
+  "T655": {
+    "F": {
+      "CSE_al": "1/4",
+      "CSE_alternate_AlB2": "1/4",
+      "LiB3_P4mbm": "1/8",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    },
+    "U": {
+      "CSE_al": "1/4",
+      "CSE_alternate_AlB2": "1/4",
+      "LiB3_P4mbm": "1/8",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    }
+  },
+  "T656": {
+    "F": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T657": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    }
+  },
+  "T658": {
+    "F": {
+      "CSE_graphite": "1/16",
+      "Li5AlO4_Pmmn": "1/8",
+      "REFBANK_LiBC_P63mmc": "7/8",
+      "THB_gamma_LiAlO2_P41212": "1/4",
+      "VNB_AlN": "3/8",
+      "VNB_hBN_fine": "1/8"
+    },
+    "U": {
+      "CSE_graphite": "1/16",
+      "Li5AlO4_Pmmn": "1/8",
+      "REFBANK_LiBC_P63mmc": "7/8",
+      "THB_gamma_LiAlO2_P41212": "1/4",
+      "VNB_AlN": "3/8",
+      "VNB_hBN_fine": "1/8"
+    }
+  },
+  "T659": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/12",
+      "LiAl_Fd3m": "1/12",
+      "LiB3_P4mbm": "1/3",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/6"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/12",
+      "LiAl_Fd3m": "1/12",
+      "LiB3_P4mbm": "1/3",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/6"
+    }
+  },
+  "T660": {
+    "F": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaCu2O4_C2c": "1/4",
+      "REFBANK_CaCu3O4_Pm3n": "1/6",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "2/3"
+    },
+    "U": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaCu2O4_C2c": "1/4",
+      "REFBANK_CaCu3O4_Pm3n": "1/6",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "2/3"
+    }
+  },
+  "T661": {
+    "F": {
+      "CSE_al": "1/3",
+      "LiAl_Fd3m": "1/12",
+      "LiB3_P4mbm": "1/3",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    },
+    "U": {
+      "CSE_al": "1/3",
+      "LiAl_Fd3m": "1/12",
+      "LiB3_P4mbm": "1/3",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    }
+  },
+  "T662": {
+    "F": {
+      "REFBANK_CaCu3O4_Pm3n": "1/6",
+      "REFBANK_CaO_Fm3m": "2/3",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrCu2O4_I41a": "1/4",
+      "REFBANK_SrF2_Fm3m": "1"
+    },
+    "U": {
+      "REFBANK_CaCu3O4_Pm3n": "1/6",
+      "REFBANK_CaO_Fm3m": "2/3",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrCu2O4_I41a": "1/4",
+      "REFBANK_SrF2_Fm3m": "1"
+    }
+  },
+  "T663": {
+    "F": {
+      "CSE_corundum": "1/6",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_LaAlO3_R3c": "1/6",
+      "REFBANK_LaNiO3_R3c": "5/6",
+      "REFBANK_Ni_Fm3m": "1/3"
+    },
+    "U": {
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    }
+  },
+  "T664": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "11/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "11/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    }
+  },
+  "T665": {
+    "F": {
+      "LiB3_P4mbm": "13/40",
+      "MTA_MgAl2O4_Fd3m": "1/2",
+      "THB_LiH": "7/10",
+      "TRH_diborane_gas": "1/20"
+    },
+    "U": {
+      "LiB3_P4mbm": "13/40",
+      "MTA_MgAl2O4_Fd3m": "1/2",
+      "THB_LiH": "7/10",
+      "TRH_diborane_gas": "1/20"
+    }
+  },
+  "T666": {
+    "F": {
+      "CSE_al": "4/5",
+      "LiB3_P4mbm": "1/5",
+      "MTA_MgB4_Pnma": "1/10",
+      "MTA_alternate_MgO_rocksalt": "8/5",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/20"
+    },
+    "U": {
+      "CSE_al": "4/5",
+      "LiB3_P4mbm": "1/5",
+      "MTA_MgB4_Pnma": "1/10",
+      "MTA_alternate_MgO_rocksalt": "8/5",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/20"
+    }
+  },
+  "T667": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    }
+  },
+  "T668": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T669": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T670": {
+    "F": {
+      "CSE_corundum": "1/6",
+      "REFBANK_LaAlO3_R3c": "1/6",
+      "REFBANK_LaNiO3_R3c": "5/6",
+      "REFBANK_Ni_Fm3m": "1/3",
+      "REFBANK_SrF2_Fm3m": "1"
+    },
+    "U": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2",
+      "REFBANK_SrF2_Fm3m": "1"
+    }
+  },
+  "T672": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "Li3BO3_replacement": "1/12",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/15",
+      "REFBANK_LiBC_P63mmc": "13/30",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "Li3BO3_replacement": "1/12",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/15",
+      "REFBANK_LiBC_P63mmc": "13/30",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T673": {
+    "F": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_MgB4_Pnma": "1/4",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "THB_LiH": "2"
+    },
+    "U": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_MgB4_Pnma": "1/4",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "THB_LiH": "2"
+    }
+  },
+  "T674": {
+    "F": {
+      "CSE_corundum": "1/6",
+      "REFBANK_LaAlO3_R3c": "1/6",
+      "REFBANK_LaNiO3_R3c": "5/6",
+      "REFBANK_Ni_Fm3m": "1/3",
+      "REFBANK_SrF2_Fm3m": "1"
+    },
+    "U": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2",
+      "REFBANK_SrF2_Fm3m": "1"
+    }
+  },
+  "T676": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T677": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    }
+  },
+  "T678": {
+    "F": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_SrNiO2_Cmcm": "1/2"
+    },
+    "U": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_SrNiO2_Cmcm": "1/2"
+    }
+  },
+  "T679": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T680": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T681": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T682": {
+    "F": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "2"
+    },
+    "U": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "2"
+    }
+  },
+  "T683": {
+    "F": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "3/2"
+    },
+    "U": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "3/2"
+    }
+  },
+  "T684": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "11/24"
+    }
+  },
+  "T685": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "5/24"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "5/24"
+    }
+  },
+  "T686": {
+    "F": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_Ni_Fm3m": "1",
+      "REFBANK_SrF2_Fm3m": "1"
+    },
+    "U": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_Ni_Fm3m": "1",
+      "REFBANK_SrF2_Fm3m": "1"
+    }
+  },
+  "T687": {
+    "F": {
+      "CSE_graphite": "1/16",
+      "Li3BO3_replacement": "1/16",
+      "Li5AlO4_Pmmn": "1/16",
+      "REFBANK_LiBC_P63mmc": "7/8",
+      "THB_gamma_LiAlO2_P41212": "15/32"
+    },
+    "U": {
+      "CSE_graphite": "1/16",
+      "Li3BO3_replacement": "1/16",
+      "Li5AlO4_Pmmn": "1/16",
+      "REFBANK_LiBC_P63mmc": "7/8",
+      "THB_gamma_LiAlO2_P41212": "15/32"
+    }
+  },
+  "T688": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T689": {
+    "F": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    },
+    "U": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    }
+  },
+  "T690": {
+    "F": {
+      "CSE_al": "1/2",
+      "LiB3_P4mbm": "1/8",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/20",
+      "REFBANK_LiBC_P63mmc": "9/20",
+      "THB_gamma_LiAlO2_P41212": "3/8"
+    },
+    "U": {
+      "CSE_al": "1/2",
+      "LiB3_P4mbm": "1/8",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/20",
+      "REFBANK_LiBC_P63mmc": "9/20",
+      "THB_gamma_LiAlO2_P41212": "3/8"
+    }
+  },
+  "T691": {
+    "F": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_al": "1/3",
+      "MTA_MgAl2O4_Fd3m": "1/6",
+      "MTA_alternate_MgO_rocksalt": "2/3",
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T692": {
+    "F": {
+      "CSE_al": "1/2",
+      "LiB3_P4mbm": "1/8",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/20",
+      "REFBANK_LiBC_P63mmc": "19/20",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    },
+    "U": {
+      "CSE_al": "1/2",
+      "LiB3_P4mbm": "1/8",
+      "MTA_alternate_MgO_rocksalt": "1",
+      "REFBANK_LiB6C_Amm2": "1/20",
+      "REFBANK_LiBC_P63mmc": "19/20",
+      "THB_gamma_LiAlO2_P41212": "1/8"
+    }
+  },
+  "T693": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T694": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T695": {
+    "F": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    },
+    "U": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    }
+  },
+  "T696": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "4/5",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "4/5",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T697": {
+    "F": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "5/24"
+    },
+    "U": {
+      "Li5AlO4_Pmmn": "1/24",
+      "LiAl_Fd3m": "1/24",
+      "LiB3_P4mbm": "1/6",
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "5/24"
+    }
+  },
+  "T698": {
+    "F": {
+      "REFBANK_LaNiO3_R3c": "1",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2"
+    },
+    "U": {
+      "REFBANK_LaNiO3_R3c": "1",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2"
+    }
+  },
+  "T699": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "9/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "9/10",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T700": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T701": {
+    "F": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    },
+    "U": {
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrAl2O4_Cc": "1/4",
+      "REFBANK_SrF2_Fm3m": "1",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    }
+  },
+  "T702": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "9/10",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "9/10",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T703": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T704": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    }
+  },
+  "T705": {
+    "F": {
+      "CSE_HHB_O2_gas": "1/4",
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    },
+    "U": {
+      "CSE_HHB_O2_gas": "1/4",
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    }
+  },
+  "T706": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "REFBANK_NaAlO2_Pna21": "1/4",
+      "THB_H2_gas": "1/2"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "REFBANK_NaAlO2_Pna21": "1/4",
+      "THB_H2_gas": "1/2"
+    }
+  },
+  "T707": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "79/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "79/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    }
+  },
+  "T708": {
+    "F": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    },
+    "U": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/4",
+      "REFBANK_SrF2_Fm3m": "1/2",
+      "REFBANK_SrNiO3_Pm3m": "1/2"
+    }
+  },
+  "T709": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T710": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "MTA_MgAl2O4_Fd3m": "1/2",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "MTA_MgAl2O4_Fd3m": "1/2",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5"
+    }
+  },
+  "T711": {
+    "F": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1"
+    },
+    "U": {
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1"
+    }
+  },
+  "T712": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "1",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T713": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T714": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "19/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "7/24"
+    }
+  },
+  "T715": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_H2_gas": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "2/5",
+      "THB_H2_gas": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T716": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/5",
+      "REFBANK_LiBC_P63mmc": "3/10",
+      "REFBANK_Na_P63mmc": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/2"
+    }
+  },
+  "T717": {
+    "F": {
+      "CSE_corundum": "1/6",
+      "REFBANK_LaAlO3_R3c": "1/6",
+      "REFBANK_LaNiO3_R3c": "5/6",
+      "REFBANK_LaOF_P4nmm": "1/2",
+      "REFBANK_Ni_Fm3m": "1/3"
+    },
+    "U": {
+      "REFBANK_LaAlO3_R3c": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_LaOF_P4nmm": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    }
+  },
+  "T718": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "6/35",
+      "REFBANK_LiBC_P63mmc": "29/35",
+      "REFBANK_NaAlO2_Pna21": "1/4",
+      "REFBANK_NaBC7_Amm2": "2/7",
+      "REFBANK_Na_P63mmc": "5/14"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "6/35",
+      "REFBANK_LiBC_P63mmc": "29/35",
+      "REFBANK_NaAlO2_Pna21": "1/4",
+      "REFBANK_NaBC7_Amm2": "2/7",
+      "REFBANK_Na_P63mmc": "5/14"
+    }
+  },
+  "T719": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "7/5",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "7/5",
+      "THB_H2_gas": "1/2",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T720": {
+    "F": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "7/5",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "CSE_graphite": "1/4",
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "7/5",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T721": {
+    "F": {
+      "CSE_HHB_O2_gas": "1/4",
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    },
+    "U": {
+      "CSE_HHB_O2_gas": "1/4",
+      "REFBANK_CaAl2O4_P21m": "1/4",
+      "REFBANK_CaF2_Fm3m": "1",
+      "REFBANK_CaO_Fm3m": "1/2",
+      "REFBANK_LaNiO3_R3c": "1/2",
+      "REFBANK_NiO_R3m_AFM": "1/2"
+    }
+  },
+  "T722": {
+    "F": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    },
+    "U": {
+      "REFBANK_LiBC_P63mmc": "3/2",
+      "THB_H2_gas": "1/2",
+      "THB_LiH": "1",
+      "THB_gamma_LiAlO2_P41212": "1/4"
+    }
+  },
+  "T723": {
+    "F": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    },
+    "U": {
+      "REFBANK_LiB6C_Amm2": "1/10",
+      "REFBANK_LiBC_P63mmc": "49/60",
+      "REFBANK_NaAlO2_Pna21": "5/24",
+      "REFBANK_NaBC7_Amm2": "1/6",
+      "THB_gamma_LiAlO2_P41212": "1/24"
+    }
+  }
+}

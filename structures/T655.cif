@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       AlOB2Li
+_chemical_formula_sum              "Al1 O1 B2 Li1"
+_cell_length_a       2.96136367651261
+_cell_length_b       2.96136367651261
+_cell_length_c       6.63397677785828
+_cell_angle_alpha    77.10313872978551
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000011
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.9504075275517665  0.9008150551035333  0.1487774173446994  1.0000
+  O   O1        1.0  0.33497053166171903  0.6699410633234358  0.9950884050148503  1.0000
+  B   B1        1.0  0.8481644904954175  0.6963289809908362  0.4555065285137439  1.0000
+  B   B2        1.0  0.5217718760176596  0.043543752035322236  0.4346843719470169  1.0000
+  Li  Li1       1.0  0.7403060122296392  0.4806120244592801  0.7790819633110767  1.0000

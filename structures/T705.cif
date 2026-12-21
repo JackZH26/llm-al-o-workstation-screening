@@ -1,0 +1,40 @@
+data_image0
+_chemical_formula_structural       AlF2O2Ca2Ni2O5La
+_chemical_formula_sum              "Al1 F2 O7 Ca2 Ni2 La1"
+_cell_length_a       3.81281533309558
+_cell_length_b       3.81281533309558
+_cell_length_c       11.498589633762911
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.0  1.0000
+  F   F1        1.0  0.49999999999999994  0.0  0.0  1.0000
+  F   F2        1.0  0.0  0.49999999999999994  0.0  1.0000
+  O   O1        1.0  0.0  0.0  0.15663335489846178  1.0000
+  O   O2        1.0  0.0  0.0  0.8433666451015371  1.0000
+  Ca  Ca1       1.0  0.49999999999999994  0.49999999999999994  0.20216133951772264  1.0000
+  Ca  Ca2       1.0  0.49999999999999994  0.49999999999999994  0.7978386604822754  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.3293013735072871  1.0000
+  Ni  Ni2       1.0  0.0  0.0  0.670698626492711  1.0000
+  O   O3        1.0  0.49999999999999994  0.0  0.3358441270181383  1.0000
+  O   O4        1.0  0.0  0.49999999999999994  0.3358441270181383  1.0000
+  O   O5        1.0  0.49999999999999994  0.0  0.6641558729818619  1.0000
+  O   O6        1.0  0.0  0.49999999999999994  0.6641558729818619  1.0000
+  O   O7        1.0  0.0  0.0  0.5000000000000004  1.0000
+  La  La1       1.0  0.49999999999999994  0.49999999999999994  0.5000000000000004  1.0000

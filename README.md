@@ -1,0 +1,68 @@
+# LLM-assisted Al–O materials screening on a personal workstation
+
+**Numerical data, structures, figures and analysis code** · Version 1.0.0
+
+[Jian Zhou](https://jzis.org/), JZ Institute of Science
+
+This collection supports a retrospective analysis of first-principles screening for aluminum–oxygen superconductor candidates. It asks which decisions survive checks of the numerical settings and of the electronic states that contribute to a screening score.
+
+The structures are computational proposals. The collection establishes neither synthesis nor experimental superconductivity. It includes no article draft, research conversations or solver executables.
+
+[Reproduce the results](REPRODUCING.md) · [Data dictionary](docs/data-dictionary.md) · [Figure guide](docs/figures.md) · [Methods and limitations](docs/methods.md) · [How to cite](#citation-and-licenses)
+
+![Three computational structures with B–C, Li–H and nickelate layers](figures/families-preview.png)
+
+[View the full figure and its scale bars](figures/families.pdf)
+
+## What can be examined
+
+| Question | Observation in this sample | Entry point |
+| --- | --- | --- |
+| Which calculations advanced? | 67 designs, 55 reduced formulas, 39 initial advancements and three phonon follow-ups | [Design ledger](tables/decisions.csv) |
+| What did the workstation run? | 705 four-rank solver attempts totaling 54.76 wall hours, including retries and controls | [Attempts](data/attempts.csv) |
+| Was the energy comparison well relaxed? | 21 of the 39 initial advancements met both residual criteria in the matching static run | [Residual sensitivity](tables/residual_sensitivity.csv) |
+| Does Al substitution improve the electronic response? | All 35 Al cells had a smaller basal length than the paired Ga cells. The density-of-states difference changed sign in 11 pairs on broadening. Only three pairs met both residual criteria in both cells. | [Coordinates and controls](tables/controls.csv) · [Electronic response](tables/control_DOS.csv) |
+| Which states supplied the high optical response? | In T723 a sampled doublet below the Fermi level accounted for 99.96% of the leading narrow-width numerator. | [Band contributions](tables/band_support.csv) · [Axial splitting](tables/axial_sweep.csv) |
+| Did the material tests settle stability? | T670 and T674 had adverse boundary-mode tests. The T723 follow-up was incomplete. | [Direct modes](tables/direct_modes.csv) · [Mesh tests](tables/grid_checks.csv) |
+| How sensitive were earlier pairing estimates? | Four archived grids were evaluated at six Gaussian widths with a common isotropic calculation. | [Mode sums](tables/harmonic_estimates.csv) |
+
+The study selected an initial local Al–O environment. Relaxations could change bond lengths and cell vectors. The count of admissible element sets, reuse of references and matched substitutions are separately measurable. The archive has no equal-cost random search or matched model trial from which to infer a speedup.
+
+## Quick start
+
+Use a fresh Python environment. The scripts read only these files and write to the three derived directories. They launch no DFT jobs.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+
+# Check the pristine release, including exact hashes.
+python code/verify.py --manifest
+
+# Recompute the numerical results and render the figures and structures.
+python code/analyze.py
+python code/crystals.py
+python code/plots.py
+python code/verify.py
+```
+
+Rendered PDFs may differ at the byte level across platforms. Run the manifest check before regenerating the figures. The numerical checks use explicit tolerances. See [reproduction details](REPRODUCING.md).
+
+## Read the collection
+
+- [data](data/) contains 30 reduced inputs, including energies, reciprocal weights, electronic spectra and dynamical matrices.
+- [tables](tables/) contains 29 generated CSV and JSON files. The original decisions and the retrospective conditions have separate fields.
+- [structures](structures/) contains 66 matched static cells and three earlier examples as CIFs. T656 has a starting structure in the numerical inputs but no matching accepted static calculation.
+- [figures](figures/) contains [three active-layer examples](figures/families.pdf), [historical structures](figures/benchmarks.pdf) and six quantitative plots. Each panel is generated from archived numbers or Cartesian positions.
+- [code](code/) contains the portable analysis, rendering and verification scripts. [MANIFEST.sha256](MANIFEST.sha256) covers all release files except itself.
+
+The numerical extracts allow reanalysis without access to the private working directory. The archive does not include every original plane-wave output, pseudopotential file or wavefunction. Full reconstruction of wavefunction matching, historical LLM choices and experimental verification lies outside its scope.
+
+## Citation and licenses
+
+Cite the exact version used, following [CITATION.cff](CITATION.cff). The versioned source is [v1.0.0](https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.0.0). This collection is separate from the [earlier LiMgAlO₂B₂ archive](https://doi.org/10.5281/zenodo.24770793).
+
+Jian Zhou (2026). *Reproducibility materials for LLM-assisted screening of Al–O superconductor candidates on a personal workstation*. Version 1.0.0. JZ Institute of Science.
+
+The software is under [MIT](LICENSES/MIT.txt). Data, figures, structures and documentation are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for attribution and file-level scope.

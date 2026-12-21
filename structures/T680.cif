@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       AlO2LiBCAlO2Li2B2
+_chemical_formula_sum              "Al2 O4 Li3 B3 C1"
+_cell_length_a       2.72994774105428
+_cell_length_b       5.089978381585468
+_cell_length_c       9.062624785610945
+_cell_angle_alpha    80.71276364734871
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5  0.17226918071838757  0.011853711313180339  1.0000
+  O   O1        1.0  0.0  0.04738057943028738  0.8934933337885448  1.0000
+  O   O2        1.0  0.0  0.3225541935356454  0.12067525649744254  1.0000
+  Li  Li1       1.0  0.0  0.9364132818394542  0.7053883151330556  1.0000
+  B   B1        1.0  0.0  0.3369790589580738  0.5119789956999665  1.0000
+  C   C1        1.0  0.5  0.17844531425089866  0.5205026763468836  1.0000
+  Al  Al2       1.0  0.0  0.6754455786294238  0.9980309820969007  1.0000
+  O   O3        1.0  0.5  0.5423912040338857  0.8884315596011754  1.0000
+  O   O4        1.0  0.5  0.8067743073345169  0.11447014950873224  1.0000
+  Li  Li2       1.0  0.5  0.446256411139576  0.7056877867245747  1.0000
+  Li  Li3       1.0  0.5  0.47523793548132726  0.24649260240268697  1.0000
+  B   B2        1.0  0.5  0.8902171351073106  0.510960016697691  1.0000
+  B   B3        1.0  0.0  0.6696358195107456  0.5030346141891608  1.0000
