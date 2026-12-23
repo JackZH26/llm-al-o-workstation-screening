@@ -2,6 +2,8 @@
 
 **Numerical data, structures, figures and analysis code** · Version 1.1.0
 
+[Archived version 1.1.0 · DOI 10.5281/zenodo.25549367](https://doi.org/10.5281/zenodo.25549367) · [GitHub release](https://github.com/JackZH26/llm-al-o-workstation-screening/releases/tag/v1.1.0)
+
 [Jian Zhou](https://jzis.org/), JZ Institute of Science
 
 This collection supports a retrospective analysis of first-principles screening for aluminum–oxygen superconductor candidates. It asks which decisions survive checks of the numerical settings and of the electronic states that contribute to a screening score.
@@ -65,8 +67,12 @@ The numerical extracts allow reanalysis without access to the private working di
 
 ## Citation and licenses
 
-Cite the exact version used, following [CITATION.cff](CITATION.cff). The versioned source is [v1.1.0](https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.1.0). This collection is separate from the [earlier LiMgAlO₂B₂ archive](https://doi.org/10.5281/zenodo.24770793).
+For the calculations reported in this study, cite the version archived on 23 December 2026.
 
-Jian Zhou (2026). *Reproducibility materials for LLM-assisted screening of Al–O superconductor candidates on a personal workstation*. Version 1.1.0. JZ Institute of Science.
+> Zhou, J. (2026). *Reproducibility materials for LLM-assisted screening of Al–O superconductor candidates on a personal workstation* (version 1.1.0) [Data set and software]. Zenodo. [https://doi.org/10.5281/zenodo.25549367](https://doi.org/10.5281/zenodo.25549367)
+
+The [Zenodo ZIP](https://zenodo.org/records/25549367) contains the 165 files from [tag v1.1.0](https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.1.0), [commit 3c22d49](https://github.com/JackZH26/llm-al-o-workstation-screening/commit/3c22d49a64e857cc6b3f45d7fe0640c3d6a2a3c3). Use the checksum manifest inside that snapshot. The default branch includes the citation information added after deposit.
+
+The [all-versions DOI](https://doi.org/10.5281/zenodo.25549366) identifies the collection across releases. The [LiMgAlO₂B₂ benchmark](https://doi.org/10.5281/zenodo.24770793) is a separate dataset.
 
 The software is under [MIT](LICENSES/MIT.txt). Data, figures, structures and documentation are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for attribution and file-level scope.

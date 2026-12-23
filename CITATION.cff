@@ -10,7 +10,9 @@ authors:
 repository-code: https://github.com/JackZH26/llm-al-o-workstation-screening
 url: https://github.com/JackZH26/llm-al-o-workstation-screening/tree/v1.1.0
 version: 1.1.0
-date-released: "2026-12-21"
+doi: "10.5281/zenodo.25549367"
+commit: "3c22d49a64e857cc6b3f45d7fe0640c3d6a2a3c3"
+date-released: "2026-12-23"
 license:
   - CC-BY-4.0
   - MIT
